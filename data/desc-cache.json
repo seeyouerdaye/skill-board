@@ -273,5 +273,6 @@
  "riekelt/multi-agent-review": "Review specs and plans before execution, not code: two model tiers per topic, a reasoning juror only on disagreement, a fail-closed verdict gate",
  "zenggeai/zgskill": "曾哥开发的 AI 时代一人公司 Skills",
  "op7418/humanizer-zh": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
- "iart-ai/web-animation-skills": "Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent."
+ "iart-ai/web-animation-skills": "Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent.",
+ "larksuite/cli": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
 }
