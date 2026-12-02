@@ -281,5 +281,10 @@
  "juneyaooo/rea-video": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
  "nanaism/yomiyasu": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
  "open-mercato/skills": "Enterprise AI Engineering skills we coined at Open Mercato (1.2M+ lines of code ERP built with AI)",
- "hyva-themes/hyva-ai-tools": "AI-powered skills for Magento 2 development with Hyva Theme. These skills extend AI coding assistants with specialized knowledge for creating Hyva themes, modules, and CMS components."
+ "hyva-themes/hyva-ai-tools": "AI-powered skills for Magento 2 development with Hyva Theme. These skills extend AI coding assistants with specialized knowledge for creating Hyva themes, modules, and CMS components.",
+ "huaweicloud/huaweicloud-skills": "",
+ "deanpeters/product-manager-skills": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
+ "tabooharmony/roblox-brain": "The Roblox Studio knowledge your coding agent is missing. Skill library for Roblox Studio game development.",
+ "iart-ai/ad-video-skills": "Claude Code skills for ad / advertising video — turn one motion-graphics template into batches of on-brand, A/B-testable ad creative, launch films, and testimonial clips.",
+ "altimateai/data-engineering-skills": "Skills related to Data Engineering Work for Claude Code"
 }
