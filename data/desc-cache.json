@@ -286,5 +286,6 @@
  "deanpeters/product-manager-skills": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
  "tabooharmony/roblox-brain": "The Roblox Studio knowledge your coding agent is missing. Skill library for Roblox Studio game development.",
  "iart-ai/ad-video-skills": "Claude Code skills for ad / advertising video — turn one motion-graphics template into batches of on-brand, A/B-testable ad creative, launch films, and testimonial clips.",
- "altimateai/data-engineering-skills": "Skills related to Data Engineering Work for Claude Code"
+ "altimateai/data-engineering-skills": "Skills related to Data Engineering Work for Claude Code",
+ "streakyc/googleworkspacecli": "Google Workspace CLI"
 }
