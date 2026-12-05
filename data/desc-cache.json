@@ -288,5 +288,10 @@
  "iart-ai/ad-video-skills": "Claude Code skills for ad / advertising video — turn one motion-graphics template into batches of on-brand, A/B-testable ad creative, launch films, and testimonial clips.",
  "altimateai/data-engineering-skills": "Skills related to Data Engineering Work for Claude Code",
  "streakyc/googleworkspacecli": "Google Workspace CLI",
- "shadcn-ui/ui": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own."
+ "shadcn-ui/ui": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+ "mchawa/eidos": "Bridging architectural intent and autonomous coding agents through living specifications, SpecDeltas, and invariant-test traceability.",
+ "cypress-io/ai-toolkit": "Fast, flexible, and open tooling for building intelligent workflows with Cypress.",
+ "cloudflare/oxlint-config": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
+ "xmindltd/xmind-cli": "",
+ "hamen/material-3-skill": "Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit"
 }

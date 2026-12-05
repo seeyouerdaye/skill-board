@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-05T11:18:40+08:00",
+ "skills": {
+  "trending": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "installs": "28.9K",
+    "installs_n": 28900,
+    "desc": ""
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "installs": "21.5K",
+    "installs_n": 21500,
+    "desc": "Agent skills"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "18.7K",
+    "installs_n": 18700,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "website-builder",
+    "repo": "flowkit-labs/skills",
+    "url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+    "installs": "15.4K",
+    "installs_n": 15400,
+    "desc": ""
+   },
+   {
+    "name": "ai-music",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/ai-music",
+    "installs": "15.2K",
+    "installs_n": 15200,
+    "desc": ""
+   },
+   {
+    "name": "video-edit",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/video-edit",
+    "installs": "15.1K",
+    "installs_n": 15100,
+    "desc": ""
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/ai-video-generation",
+    "installs": "15.1K",
+    "installs_n": 15100,
+    "desc": ""
+   },
+   {
+    "name": "reddit-automation",
+    "repo": "flowkit-labs/skills",
+    "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation",
+    "installs": "15.1K",
+    "installs_n": 15100,
+    "desc": ""
+   },
+   {
+    "name": "ai-image-generation",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+    "installs": "15.0K",
+    "installs_n": 15000,
+    "desc": ""
+   },
+   {
+    "name": "image-to-video",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/image-to-video",
+    "installs": "15.0K",
+    "installs_n": 15000,
+    "desc": ""
+   },
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "installs": "14.3K",
+    "installs_n": 14300,
+    "desc": "The open agent skills tool - npx skills"
+   },
+   {
+    "name": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+    "installs": "11.6K",
+    "installs_n": 11600,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "ai-avatar-video",
+    "repo": "qu-skills/superpowers",
+    "url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+    "installs": "8.7K",
+    "installs_n": 8700,
+    "desc": "Agent superpowers"
+   },
+   {
+    "name": "remotion-best-practices",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+    "installs": "8.7K",
+    "installs_n": 8700,
+    "desc": "Agent Skills"
+   },
+   {
+    "name": "ui-design",
+    "repo": "uxpilot-ai/frontend-design-skill",
+    "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+    "installs": "6.1K",
+    "installs_n": 6100,
+    "desc": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code"
+   },
+   {
+    "name": "grilling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grilling",
+    "installs": "6.0K",
+    "installs_n": 6000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "agent-browser",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/agent-browser",
+    "installs": "5.5K",
+    "installs_n": 5500,
+    "desc": ""
+   },
+   {
+    "name": "grill-me",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+    "installs": "5.4K",
+    "installs_n": 5400,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "101-skills/superpowers",
+    "url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+    "installs": "4.7K",
+    "installs_n": 4700,
+    "desc": "Agent superpowers"
+   },
+   {
+    "name": "domain-modeling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "installs": "4.7K",
+    "installs_n": 4700,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   }
+  ],
+  "hot": [
+   {
+    "name": "outclass-design",
+    "repo": "outclass.design",
+    "url": "https://www.skills.sh/site/outclass.design/outclass-design",
+    "installs": "21",
+    "installs_n": 21,
+    "desc": ""
+   },
+   {
+    "name": "eidos",
+    "repo": "mchawa/eidos",
+    "url": "https://www.skills.sh/mchawa/eidos/eidos",
+    "installs": "10",
+    "installs_n": 10,
+    "desc": "Bridging architectural intent and autonomous coding agents through living specifications, SpecDeltas, and invariant-test traceability."
+   },
+   {
+    "name": "cypress-docs",
+    "repo": "cypress-io/ai-toolkit",
+    "url": "https://www.skills.sh/cypress-io/ai-toolkit/cypress-docs",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Fast, flexible, and open tooling for building intelligent workflows with Cypress."
+   },
+   {
+    "name": "diagramming-processes",
+    "repo": "riekelt/technical-writer",
+    "url": "https://www.skills.sh/riekelt/technical-writer/diagramming-processes",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Engineering writing skills for agents: specs, ADRs, changelogs, runbooks, migration guides, postmortems. Every claim sourced, no AI tells"
+   },
+   {
+    "name": "reviewing-technical-prose",
+    "repo": "riekelt/technical-writer",
+    "url": "https://www.skills.sh/riekelt/technical-writer/reviewing-technical-prose",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Engineering writing skills for agents: specs, ADRs, changelogs, runbooks, migration guides, postmortems. Every claim sourced, no AI tells"
+   },
+   {
+    "name": "cypress-explain",
+    "repo": "cypress-io/ai-toolkit",
+    "url": "https://www.skills.sh/cypress-io/ai-toolkit/cypress-explain",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Fast, flexible, and open tooling for building intelligent workflows with Cypress."
+   },
+   {
+    "name": "writing-issues",
+    "repo": "riekelt/technical-writer",
+    "url": "https://www.skills.sh/riekelt/technical-writer/writing-issues",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Engineering writing skills for agents: specs, ADRs, changelogs, runbooks, migration guides, postmortems. Every claim sourced, no AI tells"
+   },
+   {
+    "name": "writing-postmortems",
+    "repo": "riekelt/technical-writer",
+    "url": "https://www.skills.sh/riekelt/technical-writer/writing-postmortems",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Engineering writing skills for agents: specs, ADRs, changelogs, runbooks, migration guides, postmortems. Every claim sourced, no AI tells"
+   },
+   {
+    "name": "cypress-author",
+    "repo": "cypress-io/ai-toolkit",
+    "url": "https://www.skills.sh/cypress-io/ai-toolkit/cypress-author",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Fast, flexible, and open tooling for building intelligent workflows with Cypress."
+   },
+   {
+    "name": "technical-writing",
+    "repo": "riekelt/technical-writer",
+    "url": "https://www.skills.sh/riekelt/technical-writer/technical-writing",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Engineering writing skills for agents: specs, ADRs, changelogs, runbooks, migration guides, postmortems. Every claim sourced, no AI tells"
+   },
+   {
+    "name": "verifying-before-done",
+    "repo": "riekelt/principal-engineer",
+    "url": "https://www.skills.sh/riekelt/principal-engineer/verifying-before-done",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Engineering discipline for agents: ground before coding, no silent error swallows, one source of truth, verify before claiming done"
+   },
+   {
+    "name": "migrate-oxlint-config",
+    "repo": "cloudflare/oxlint-config",
+    "url": "https://www.skills.sh/cloudflare/oxlint-config/migrate-oxlint-config",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects"
+   },
+   {
+    "name": "handling-failures",
+    "repo": "riekelt/principal-engineer",
+    "url": "https://www.skills.sh/riekelt/principal-engineer/handling-failures",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Engineering discipline for agents: ground before coding, no silent error swallows, one source of truth, verify before claiming done"
+   },
+   {
+    "name": "xmind-file",
+    "repo": "xmindltd/xmind-cli",
+    "url": "https://www.skills.sh/xmindltd/xmind-cli/xmind-file",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": ""
+   },
+   {
+    "name": "create-verification-skill",
+    "repo": "cursor/plugins",
+    "url": "https://www.skills.sh/cursor/plugins/create-verification-skill",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Cursor plugin specification and official plugins"
+   },
+   {
+    "name": "guarding-architecture",
+    "repo": "riekelt/principal-engineer",
+    "url": "https://www.skills.sh/riekelt/principal-engineer/guarding-architecture",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Engineering discipline for agents: ground before coding, no silent error swallows, one source of truth, verify before claiming done"
+   },
+   {
+    "name": "material-3",
+    "repo": "hamen/material-3-skill",
+    "url": "https://www.skills.sh/hamen/material-3-skill/material-3",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit"
+   },
+   {
+    "name": "keeping-one-source-of-truth",
+    "repo": "riekelt/principal-engineer",
+    "url": "https://www.skills.sh/riekelt/principal-engineer/keeping-one-source-of-truth",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Engineering discipline for agents: ground before coding, no silent error swallows, one source of truth, verify before claiming done"
+   },
+   {
+    "name": "multi-agent-review",
+    "repo": "riekelt/multi-agent-review",
+    "url": "https://www.skills.sh/riekelt/multi-agent-review/multi-agent-review",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Review specs and plans before execution, not code: two model tiers per topic, a reasoning juror only on disagreement, a fail-closed verdict gate"
+   },
+   {
+    "name": "binance-agentic-wallet",
+    "repo": "binance/binance-skills-hub",
+    "url": "https://www.skills.sh/binance/binance-skills-hub/binance-agentic-wallet",
+    "installs": "2",
+    "installs_n": 2,
+    "desc": "Binance Skills Hub is an open skills marketplace that gives AI agents native access to crypto"
+   }
+  ]
+ },
+ "projects": [
+  {
+   "name": "wrong-nebula/forma",
+   "stars": 7913,
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/forma",
+   "delta": 1463
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 156653,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 1182
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 489683,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 670
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 89558,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 577
+  },
+  {
+   "name": "mxhm11cr/WSM",
+   "stars": 3256,
+   "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "delta": 575
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "stars": 122971,
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "delta": 480
+  },
+  {
+   "name": "erkamyaman/rust-anything",
+   "stars": 14064,
+   "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "delta": 434
+  },
+  {
+   "name": "ersinkoc/phonebox",
+   "stars": 12038,
+   "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "delta": 365
+  },
+  {
+   "name": "isaac-btw/AmericasLauncher",
+   "stars": 1730,
+   "desc": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+   "url": "https://github.com/isaac-btw/AmericasLauncher",
+   "delta": 345
+  },
+  {
+   "name": "microsoft/FreeHand",
+   "stars": 1758,
+   "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+   "url": "https://github.com/microsoft/FreeHand",
+   "delta": 320
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 158817,
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "delta": 303
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": 122101,
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "url": "https://github.com/pbakaus/impeccable",
+   "delta": 294
+  },
+  {
+   "name": "EL4CTEO/fast-anything",
+   "stars": 6491,
+   "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "delta": 284
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "stars": 216899,
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "delta": 279
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 95901,
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 272
+  },
+  {
+   "name": "nvdriver/nvdriver",
+   "stars": 6683,
+   "desc": "",
+   "url": "https://github.com/nvdriver/nvdriver",
+   "delta": 207
+  },
+  {
+   "name": "paperclipai/paperclip",
+   "stars": 119537,
+   "desc": "The open-source app everyone uses to manage agents at work",
+   "url": "https://github.com/paperclipai/paperclip",
+   "delta": 188
+  },
+  {
+   "name": "alesha-pro/llm.asm",
+   "stars": 5859,
+   "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "delta": 187
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "stars": 268388,
+   "desc": "The agent that grows with you",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "delta": 178
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 4289,
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "delta": 157
+  }
+ ],
+ "meta": {
+  "alerts": [],
+  "pool_size": 200,
+  "projects_by_delta": true,
+  "sources": [
+   "https://www.skills.sh/trending",
+   "https://www.skills.sh/hot",
+   "GitHub Search API (stars>500 pushed>1d / created>30d stars>100)"
+  ]
+ }
+}
