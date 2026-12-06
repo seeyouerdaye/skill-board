@@ -293,5 +293,7 @@
  "cypress-io/ai-toolkit": "Fast, flexible, and open tooling for building intelligent workflows with Cypress.",
  "cloudflare/oxlint-config": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
  "xmindltd/xmind-cli": "",
- "hamen/material-3-skill": "Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit"
+ "hamen/material-3-skill": "Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit",
+ "chromedevtools/chrome-devtools-mcp": "Chrome DevTools for coding agents",
+ "marycache/imozuru": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル"
 }
