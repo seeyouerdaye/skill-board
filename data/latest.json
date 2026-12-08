@@ -1,471 +1,471 @@
 {
- "generated_at": "2026-12-07T10:59:04+08:00",
+ "generated_at": "2026-12-08T15:24:02+08:00",
  "skills": {
   "trending": [
    {
     "name": "ai-video-generation",
     "repo": "beltsh/superpowers",
     "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
-    "installs": "29.3K",
-    "installs_n": 29300,
+    "installs": "28.9K",
+    "installs_n": 28900,
     "desc": ""
    },
    {
     "name": "design-mobile-apps",
     "repo": "designed-by-ai/skills",
     "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
-    "installs": "16.9K",
-    "installs_n": 16900,
+    "installs": "22.9K",
+    "installs_n": 22900,
     "desc": "Agent skills"
    },
    {
-    "name": "ai-image-generation",
-    "repo": "gencraft-labs/skills",
-    "url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
-    "installs": "15.8K",
-    "installs_n": 15800,
-    "desc": ""
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "22.2K",
+    "installs_n": 22200,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "installs": "15.4K",
+    "installs_n": 15400,
+    "desc": "The open agent skills tool - npx skills"
    },
    {
     "name": "website-builder",
     "repo": "flowkit-labs/skills",
     "url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
-    "installs": "15.6K",
-    "installs_n": 15600,
+    "installs": "15.3K",
+    "installs_n": 15300,
+    "desc": ""
+   },
+   {
+    "name": "image-to-video",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/image-to-video",
+    "installs": "15.1K",
+    "installs_n": 15100,
+    "desc": ""
+   },
+   {
+    "name": "ai-music",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/ai-music",
+    "installs": "15.1K",
+    "installs_n": 15100,
     "desc": ""
    },
    {
     "name": "reddit-automation",
     "repo": "flowkit-labs/skills",
     "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation",
-    "installs": "15.5K",
-    "installs_n": 15500,
+    "installs": "15.1K",
+    "installs_n": 15100,
+    "desc": ""
+   },
+   {
+    "name": "ai-image-generation",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+    "installs": "15.1K",
+    "installs_n": 15100,
     "desc": ""
    },
    {
     "name": "video-edit",
     "repo": "gencraft-labs/skills",
     "url": "https://www.skills.sh/gencraft-labs/skills/video-edit",
-    "installs": "15.5K",
-    "installs_n": 15500,
+    "installs": "15.0K",
+    "installs_n": 15000,
     "desc": ""
    },
    {
-    "name": "find-skills",
-    "repo": "vercel-labs/skills",
-    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
-    "installs": "12.6K",
-    "installs_n": 12600,
-    "desc": "The open agent skills tool - npx skills"
-   },
-   {
-    "name": "agent-browser",
-    "repo": "vercel-labs/agent-browser",
-    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
-    "installs": "12.1K",
-    "installs_n": 12100,
-    "desc": "Browser automation CLI for AI agents"
+    "name": "ai-video-generation",
+    "repo": "gencraft-labs/skills",
+    "url": "https://www.skills.sh/gencraft-labs/skills/ai-video-generation",
+    "installs": "14.9K",
+    "installs_n": 14900,
+    "desc": ""
    },
    {
     "name": "hyperframes",
     "repo": "heygen-com/hyperframes",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
-    "installs": "10.6K",
-    "installs_n": 10600,
+    "installs": "12.7K",
+    "installs_n": 12700,
     "desc": "Write HTML. Render video. Built for agents."
-   },
-   {
-    "name": "ai-avatar-video",
-    "repo": "qu-skills/superpowers",
-    "url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
-    "installs": "8.8K",
-    "installs_n": 8800,
-    "desc": "Agent superpowers"
    },
    {
     "name": "remotion-best-practices",
     "repo": "remotion-dev/skills",
     "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
-    "installs": "8.7K",
-    "installs_n": 8700,
+    "installs": "9.0K",
+    "installs_n": 9000,
     "desc": "Agent Skills"
    },
    {
-    "name": "agent-browser",
-    "repo": "beltsh/superpowers",
-    "url": "https://www.skills.sh/beltsh/superpowers/agent-browser",
-    "installs": "5.6K",
-    "installs_n": 5600,
-    "desc": ""
-   },
-   {
-    "name": "ai-video-generation",
-    "repo": "101-skills/superpowers",
-    "url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
-    "installs": "4.7K",
-    "installs_n": 4700,
+    "name": "ai-avatar-video",
+    "repo": "qu-skills/superpowers",
+    "url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+    "installs": "8.7K",
+    "installs_n": 8700,
     "desc": "Agent superpowers"
    },
    {
-    "name": "grill-me",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
-    "installs": "4.5K",
-    "installs_n": 4500,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+    "name": "remotion-render",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-render",
+    "installs": "8.4K",
+    "installs_n": 8400,
+    "desc": "Agent Skills"
    },
    {
     "name": "grilling",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/grilling",
-    "installs": "4.4K",
-    "installs_n": 4400,
+    "installs": "6.6K",
+    "installs_n": 6600,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
-    "name": "anti-prose-slop",
-    "repo": "proseify.xyz",
-    "url": "https://www.skills.sh/site/proseify.xyz/anti-prose-slop",
-    "installs": "4.4K",
-    "installs_n": 4400,
+    "name": "grill-me",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+    "installs": "6.2K",
+    "installs_n": 6200,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "agent-browser",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/agent-browser",
+    "installs": "5.4K",
+    "installs_n": 5400,
     "desc": ""
    },
    {
-    "name": "frontend-design",
-    "repo": "anthropics/skills",
-    "url": "https://www.skills.sh/anthropics/skills/frontend-design",
-    "installs": "4.1K",
-    "installs_n": 4100,
-    "desc": "Public repository for Agent Skills"
+    "name": "microsoft-foundry",
+    "repo": "microsoft/azure-skills",
+    "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+    "installs": "5.2K",
+    "installs_n": 5200,
+    "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
-    "name": "outclass-design",
-    "repo": "outclass.design",
-    "url": "https://www.skills.sh/site/outclass.design/outclass-design",
-    "installs": "4.0K",
-    "installs_n": 4000,
-    "desc": ""
-   },
-   {
-    "name": "thinkui",
-    "repo": "thinkui.xyz",
-    "url": "https://www.skills.sh/site/thinkui.xyz/thinkui",
-    "installs": "4.0K",
-    "installs_n": 4000,
-    "desc": ""
-   },
-   {
-    "name": "slideshow",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/slideshow",
-    "installs": "3.9K",
-    "installs_n": 3900,
-    "desc": "Write HTML. Render video. Built for agents."
+    "name": "domain-modeling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "installs": "5.0K",
+    "installs_n": 5000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ],
   "hot": [
    {
-    "name": "explore-run",
-    "repo": "lllllllama/rigorpilot-skills",
-    "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/explore-run",
-    "installs": "232",
-    "installs_n": 232,
-    "desc": "README-first research reproduction skills with bounded execution, auditable evidence, and byte-preserving README annotations."
+    "name": "skill-security",
+    "repo": "superagent-ai/skills",
+    "url": "https://www.skills.sh/superagent-ai/skills/skill-security",
+    "installs": "42",
+    "installs_n": 42,
+    "desc": "A collection of security skills"
    },
    {
-    "name": "find-skills",
-    "repo": "vercel-labs/skills",
-    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
-    "installs": "561",
-    "installs_n": 561,
-    "desc": "The open agent skills tool - npx skills"
+    "name": "ci-cd-security",
+    "repo": "superagent-ai/skills",
+    "url": "https://www.skills.sh/superagent-ai/skills/ci-cd-security",
+    "installs": "41",
+    "installs_n": 41,
+    "desc": "A collection of security skills"
    },
    {
-    "name": "lark-shared",
-    "repo": "open.feishu.cn",
-    "url": "https://www.skills.sh/site/open.feishu.cn/lark-shared",
-    "installs": "226",
-    "installs_n": 226,
+    "name": "happywan-pe",
+    "repo": "happywan.cn",
+    "url": "https://www.skills.sh/site/happywan.cn/happywan-pe",
+    "installs": "16",
+    "installs_n": 16,
     "desc": ""
    },
    {
-    "name": "diagnosing-bugs",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/diagnosing-bugs",
-    "installs": "164",
-    "installs_n": 164,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+    "name": "pptx-nova",
+    "repo": "hustcer/pptx-nova",
+    "url": "https://www.skills.sh/hustcer/pptx-nova/pptx-nova",
+    "installs": "16",
+    "installs_n": 16,
+    "desc": "PowerPoint, rebuilt for agents. Not another slide generator. Create, edit, translate, and refurbish truly editable decks with DeckKit design systems, template-aware workflows, and visual QA. Powered by xdoc."
    },
    {
-    "name": "hyperframes",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
-    "installs": "389",
-    "installs_n": 389,
-    "desc": "Write HTML. Render video. Built for agents."
+    "name": "resume-quantifier",
+    "repo": "paramchoudhary/resumeskills",
+    "url": "https://www.skills.sh/paramchoudhary/resumeskills/resume-quantifier",
+    "installs": "16",
+    "installs_n": 16,
+    "desc": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search."
    },
    {
-    "name": "handoff",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/handoff",
-    "installs": "136",
-    "installs_n": 136,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+    "name": "land",
+    "repo": "jwh3times/skills",
+    "url": "https://www.skills.sh/jwh3times/skills/land",
+    "installs": "13",
+    "installs_n": 13,
+    "desc": "Agent skills shared across jwh3times repositories: one body per skill, tailored per repo through docs/agents/ settings."
    },
    {
-    "name": "wind-mcp-skill",
-    "repo": "wind-alice/alicemarket",
-    "url": "https://www.skills.sh/wind-alice/alicemarket/wind-mcp-skill",
-    "installs": "87",
-    "installs_n": 87,
-    "desc": "将 Wind 丰富的金融数据、专业工具、技能Skill与专家Agent能力开放给各类 Agent 和智能应用。通过 MCP、Skill、API 等标准化方式，为不同场景下的 Agent 提供股票、债券、基金、期货、期权、宏观、行业、新闻、研报、会议等全市场、全资产、全品类资讯能力。不仅支持行情、财务、新闻、公告、研报、会议等资讯的查询能力；更可将Wind Alice的多专家Agent能力全面输出，让你的Agent与AI系统直接完成行业与公司分析、资产分析与策略回测、估值与建模计算、风险识别、报告生成等复杂专业任务。让每一个需要金融能力的 Agent 都能够快速连接 Wind，获得可信的金融数据与专业技能。"
+    "name": "tech-resume-optimizer",
+    "repo": "paramchoudhary/resumeskills",
+    "url": "https://www.skills.sh/paramchoudhary/resumeskills/tech-resume-optimizer",
+    "installs": "16",
+    "installs_n": 16,
+    "desc": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search."
    },
    {
-    "name": "pr",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/pr",
-    "installs": "117",
-    "installs_n": 117,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+    "name": "resume-ats-optimizer",
+    "repo": "paramchoudhary/resumeskills",
+    "url": "https://www.skills.sh/paramchoudhary/resumeskills/resume-ats-optimizer",
+    "installs": "16",
+    "installs_n": 16,
+    "desc": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search."
    },
    {
-    "name": "lark-shared",
-    "repo": "larksuite/cli",
-    "url": "https://www.skills.sh/larksuite/cli/lark-shared",
-    "installs": "80",
-    "installs_n": 80,
-    "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
+    "name": "next-dev-loop",
+    "repo": "vercel/next.js",
+    "url": "https://www.skills.sh/vercel/next.js/next-dev-loop",
+    "installs": "15",
+    "installs_n": 15,
+    "desc": "The React Framework"
    },
    {
-    "name": "archify",
-    "repo": "archify.si",
-    "url": "https://www.skills.sh/site/archify.si/archify",
-    "installs": "85",
-    "installs_n": 85,
+    "name": "resume-bullet-writer",
+    "repo": "paramchoudhary/resumeskills",
+    "url": "https://www.skills.sh/paramchoudhary/resumeskills/resume-bullet-writer",
+    "installs": "16",
+    "installs_n": 16,
+    "desc": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search."
+   },
+   {
+    "name": "audit-website",
+    "repo": "squirrelscan/skills",
+    "url": "https://www.skills.sh/squirrelscan/skills/audit-website",
+    "installs": "11",
+    "installs_n": 11,
+    "desc": "Agent skills for squirrelscan, the website QA tool for your coding agent (360+ audit rules)."
+   },
+   {
+    "name": "auto-discovery-agent",
+    "repo": "api/git",
+    "url": "https://www.skills.sh/api/git/auto-discovery-agent",
+    "installs": "7",
+    "installs_n": 7,
     "desc": ""
    },
    {
-    "name": "lark-doc",
-    "repo": "larksuite/cli",
-    "url": "https://www.skills.sh/larksuite/cli/lark-doc",
-    "installs": "78",
-    "installs_n": 78,
-    "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
+    "name": "broken-link-checker",
+    "repo": "squirrelscan/skills",
+    "url": "https://www.skills.sh/squirrelscan/skills/broken-link-checker",
+    "installs": "10",
+    "installs_n": 10,
+    "desc": "Agent skills for squirrelscan, the website QA tool for your coding agent (360+ audit rules)."
    },
    {
-    "name": "media-use",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
-    "installs": "364",
-    "installs_n": 364,
-    "desc": "Write HTML. Render video. Built for agents."
-   },
-   {
-    "name": "setup-pre-commit",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/setup-pre-commit",
-    "installs": "87",
-    "installs_n": 87,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
-   },
-   {
-    "name": "archify-pr",
-    "repo": "archify.si",
-    "url": "https://www.skills.sh/site/archify.si/archify-pr",
-    "installs": "75",
-    "installs_n": 75,
+    "name": "explaining-code",
+    "repo": "generativeagents/training-claude-code",
+    "url": "https://www.skills.sh/generativeagents/training-claude-code/explaining-code",
+    "installs": "6",
+    "installs_n": 6,
     "desc": ""
    },
    {
-    "name": "reverse-any-video",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/reverse-any-video",
-    "installs": "339",
-    "installs_n": 339,
-    "desc": "Write HTML. Render video. Built for agents."
+    "name": "cr-request",
+    "repo": "sentimony/agentic-workflow",
+    "url": "https://www.skills.sh/sentimony/agentic-workflow/cr-request",
+    "installs": "5",
+    "installs_n": 5,
+    "desc": "Agentic workflow skills for Claude Code and Codex: the awf plugin"
    },
    {
-    "name": "writing-fragments",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/writing-fragments",
-    "installs": "85",
-    "installs_n": 85,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+    "name": "meme-rush",
+    "repo": "binance/binance-skills-hub",
+    "url": "https://www.skills.sh/binance/binance-skills-hub/meme-rush",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Binance Skills Hub is an open skills marketplace that gives AI agents native access to crypto"
    },
    {
-    "name": "writing-plans",
-    "repo": "obra/superpowers",
-    "url": "https://www.skills.sh/obra/superpowers/writing-plans",
-    "installs": "56",
-    "installs_n": 56,
-    "desc": "An agentic skills framework & software development methodology that works."
+    "name": "next-cache-components-adoption",
+    "repo": "vercel/next.js",
+    "url": "https://www.skills.sh/vercel/next.js/next-cache-components-adoption",
+    "installs": "15",
+    "installs_n": 15,
+    "desc": "The React Framework"
    },
    {
-    "name": "style-sampling",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/style-sampling",
-    "installs": "337",
-    "installs_n": 337,
-    "desc": "Write HTML. Render video. Built for agents."
+    "name": "vip-test-executor",
+    "repo": "api/git",
+    "url": "https://www.skills.sh/api/git/vip-test-executor",
+    "installs": "7",
+    "installs_n": 7,
+    "desc": ""
    },
    {
-    "name": "web-design-guidelines",
-    "repo": "vercel-labs/agent-skills",
-    "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
-    "installs": "126",
-    "installs_n": 126,
-    "desc": "Vercel's official collection of agent skills"
+    "name": "use-link-identity",
+    "repo": "stripe/link-cli",
+    "url": "https://www.skills.sh/stripe/link-cli/use-link-identity",
+    "installs": "5",
+    "installs_n": 5,
+    "desc": "Let your agents spend on your behalf. Your payment credentials are never exposed. You approve every purchase."
    },
    {
-    "name": "hyperframes-cli",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
-    "installs": "359",
-    "installs_n": 359,
-    "desc": "Write HTML. Render video. Built for agents."
+    "name": "financial-insights",
+    "repo": "stripe/link-cli",
+    "url": "https://www.skills.sh/stripe/link-cli/financial-insights",
+    "installs": "5",
+    "installs_n": 5,
+    "desc": "Let your agents spend on your behalf. Your payment credentials are never exposed. You approve every purchase."
    }
   ]
  },
  "projects": [
   {
-   "name": "stablyai/orca",
-   "stars": 160650,
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "url": "https://github.com/stablyai/orca",
-   "delta": 2220
+   "name": "larpcity/larp",
+   "stars": 9999,
+   "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "url": "https://github.com/larpcity/larp",
+   "delta": 3848
   },
   {
-   "name": "wrong-nebula/forma",
-   "stars": 11390,
-   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "url": "https://github.com/wrong-nebula/forma",
-   "delta": 1439
+   "name": "stablyai/orca",
+   "stars": 164497,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 3847
   },
   {
    "name": "microsoft/FreeHand",
-   "stars": 3688,
-   "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+   "stars": 6631,
+   "desc": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
    "url": "https://github.com/microsoft/FreeHand",
-   "delta": 1106
-  },
-  {
-   "name": "morluto/rea",
-   "stars": 491551,
-   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "url": "https://github.com/morluto/rea",
-   "delta": 964
+   "delta": 2943
   },
   {
    "name": "pingdotgg/t3code",
-   "stars": 91305,
+   "stars": 92745,
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
    "url": "https://github.com/pingdotgg/t3code",
-   "delta": 929
+   "delta": 1440
   },
   {
-   "name": "openai/mcpfs",
-   "stars": 2598,
-   "desc": "MCP Filesystem Tools",
-   "url": "https://github.com/openai/mcpfs",
-   "delta": 821
+   "name": "morluto/rea",
+   "stars": 492867,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 1316
+  },
+  {
+   "name": "ibelick/skills",
+   "stars": 2623,
+   "desc": "Making things with agents.",
+   "url": "https://github.com/ibelick/skills",
+   "delta": 769
   },
   {
    "name": "mxhm11cr/WSM",
-   "stars": 4526,
+   "stars": 5253,
    "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
    "url": "https://github.com/mxhm11cr/WSM",
-   "delta": 731
-  },
-  {
-   "name": "zheznanohana/nekodrop",
-   "stars": 2077,
-   "desc": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-   "url": "https://github.com/zheznanohana/nekodrop",
-   "delta": 677
-  },
-  {
-   "name": "ersinkoc/phonebox",
-   "stars": 13169,
-   "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "url": "https://github.com/ersinkoc/phonebox",
-   "delta": 661
-  },
-  {
-   "name": "ZiChuanLan/freebie-radar",
-   "stars": 4879,
-   "desc": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-   "url": "https://github.com/ZiChuanLan/freebie-radar",
-   "delta": 570
+   "delta": 727
   },
   {
    "name": "pbakaus/impeccable",
-   "stars": 123079,
+   "stars": 123721,
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "url": "https://github.com/pbakaus/impeccable",
-   "delta": 504
+   "delta": 642
   },
   {
-   "name": "baidu/Unlimited-SVG",
-   "stars": 3463,
-   "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-   "url": "https://github.com/baidu/Unlimited-SVG",
-   "delta": 494
-  },
-  {
-   "name": "Alishahryar1/free-claude-code",
-   "stars": 77819,
-   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "url": "https://github.com/Alishahryar1/free-claude-code",
-   "delta": 464
+   "name": "zheznanohana/nekodrop",
+   "stars": 2700,
+   "desc": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+   "url": "https://github.com/zheznanohana/nekodrop",
+   "delta": 623
   },
   {
    "name": "unslothai/unsloth",
-   "stars": 81709,
+   "stars": 82247,
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "url": "https://github.com/unslothai/unsloth",
-   "delta": 450
+   "delta": 538
   },
   {
    "name": "heygen-com/hyperframes",
-   "stars": 96720,
+   "stars": 97246,
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "url": "https://github.com/heygen-com/hyperframes",
-   "delta": 440
+   "delta": 526
   },
   {
-   "name": "margbug01/MyDouyin",
-   "stars": 2365,
-   "desc": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-   "url": "https://github.com/margbug01/MyDouyin",
-   "delta": 400
+   "name": "AgenticOrgLab/ExecOrchestra",
+   "stars": 1845,
+   "desc": "Heterogeneous Resource Routing and Orchestration",
+   "url": "https://github.com/AgenticOrgLab/ExecOrchestra",
+   "delta": 508
   },
   {
-   "name": "xikhar/papercraft",
-   "stars": 3475,
-   "desc": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-   "url": "https://github.com/xikhar/papercraft",
-   "delta": 395
+   "name": "baidu/Unlimited-SVG",
+   "stars": 3969,
+   "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+   "url": "https://github.com/baidu/Unlimited-SVG",
+   "delta": 506
+  },
+  {
+   "name": "Koimsurai/Arke",
+   "stars": 4883,
+   "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "url": "https://github.com/Koimsurai/Arke",
+   "delta": 503
   },
   {
    "name": "DeadInternetStudios/100x-engineer-skill",
-   "stars": 4862,
+   "stars": 5361,
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "delta": 367
+   "delta": 499
   },
   {
-   "name": "erkamyaman/rust-anything",
-   "stars": 14721,
-   "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "delta": 298
+   "name": "margbug01/MyDouyin",
+   "stars": 2837,
+   "desc": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+   "url": "https://github.com/margbug01/MyDouyin",
+   "delta": 472
   },
   {
-   "name": "nvdriver/nvdriver",
-   "stars": 7364,
-   "desc": "",
-   "url": "https://github.com/nvdriver/nvdriver",
-   "delta": 281
+   "name": "openai/mcpfs",
+   "stars": 3065,
+   "desc": "MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "delta": 467
+  },
+  {
+   "name": "career-ops-hq/career-ops",
+   "stars": 87267,
+   "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "delta": 389
+  },
+  {
+   "name": "WhiteBr1ck/agy-powertools",
+   "stars": 5317,
+   "desc": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+   "url": "https://github.com/WhiteBr1ck/agy-powertools",
+   "delta": 332
+  },
+  {
+   "name": "INK-Q/agy-fast",
+   "stars": 4719,
+   "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "url": "https://github.com/INK-Q/agy-fast",
+   "delta": 324
   }
  ],
  "meta": {

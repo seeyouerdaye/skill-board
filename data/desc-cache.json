@@ -295,5 +295,7 @@
  "xmindltd/xmind-cli": "",
  "hamen/material-3-skill": "Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit",
  "chromedevtools/chrome-devtools-mcp": "Chrome DevTools for coding agents",
- "marycache/imozuru": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル"
+ "marycache/imozuru": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル",
+ "generativeagents/training-claude-code": "",
+ "sentimony/agentic-workflow": "Agentic workflow skills for Claude Code and Codex: the awf plugin"
 }
