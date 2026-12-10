@@ -307,5 +307,6 @@
  "el4cteo/blender-skills": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
  "justin-sky/experience-engine-skill": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
  "saadshahd/moo.md": "A Claude Code plugin that keeps you understanding what you sign to own.",
- "stripe/ai": "One-stop shop for building AI-powered products and businesses with Stripe."
+ "stripe/ai": "One-stop shop for building AI-powered products and businesses with Stripe.",
+ "iannuttall/seo-skills": "Agent skills for Google Search Console, keyword research, internal links, AI search visibility and technical site audits."
 }
