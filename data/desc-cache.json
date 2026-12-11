@@ -308,5 +308,14 @@
  "justin-sky/experience-engine-skill": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
  "saadshahd/moo.md": "A Claude Code plugin that keeps you understanding what you sign to own.",
  "stripe/ai": "One-stop shop for building AI-powered products and businesses with Stripe.",
- "iannuttall/seo-skills": "Agent skills for Google Search Console, keyword research, internal links, AI search visibility and technical site audits."
+ "iannuttall/seo-skills": "Agent skills for Google Search Console, keyword research, internal links, AI search visibility and technical site audits.",
+ "pixijs/pixijs-skills": "Official AI skills for PixiJS. These skills teach AI coding agents how to correctly use PixiJS",
+ "bitrix/aidd": "",
+ "superdesigndev/treg": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+ "ibelick/skills": "Making things with agents.",
+ "jezweb/claude-skills": "Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations.",
+ "sap/ai-skills-library": "Discover AI skills for SAP — search, filter, and install skills for your digital assistant.",
+ "apify/awesome-skills": "Community collection of Apify agent skills for AI coding assistants",
+ "makenotion/skills": "Notion skills for agents",
+ "runpod/runpod-plugins-official": "Official Runpod plugin for AI coding agents. Skills plus the hosted Runpod MCP server for managing pods, serverless endpoints, templates and volumes. Works with Claude Code, Codex and Gemini CLI."
 }
