@@ -317,5 +317,11 @@
  "sap/ai-skills-library": "Discover AI skills for SAP — search, filter, and install skills for your digital assistant.",
  "apify/awesome-skills": "Community collection of Apify agent skills for AI coding assistants",
  "makenotion/skills": "Notion skills for agents",
- "runpod/runpod-plugins-official": "Official Runpod plugin for AI coding agents. Skills plus the hosted Runpod MCP server for managing pods, serverless endpoints, templates and volumes. Works with Claude Code, Codex and Gemini CLI."
+ "runpod/runpod-plugins-official": "Official Runpod plugin for AI coding agents. Skills plus the hosted Runpod MCP server for managing pods, serverless endpoints, templates and volumes. Works with Claude Code, Codex and Gemini CLI.",
+ "dboeckli/ai-agent-skills": "Reusable AI agent skills in the open SKILL.md format for Claude Code, opencode and other agents.",
+ "kunchenguid/kun": "Think and build like a principal engineer. Leverage Kun's experience, knowledge, tools, workflows, and skills to help you get shit done.",
+ "kunchenguid/vision": "Agent skill that mines your repo's history to draft a vision document, stress-tests it with hard hypotheticals, and iterates with you on an interactive review board.",
+ "usestrix/strix": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+ "minimax-ai/minimax-h3": "",
+ "kunchenguid/firstmate": "Talk to one agent. Ship with a crew."
 }
