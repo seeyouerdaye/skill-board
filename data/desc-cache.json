@@ -323,5 +323,13 @@
  "kunchenguid/vision": "Agent skill that mines your repo's history to draft a vision document, stress-tests it with hard hypotheticals, and iterates with you on an interactive review board.",
  "usestrix/strix": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
  "minimax-ai/minimax-h3": "",
- "kunchenguid/firstmate": "Talk to one agent. Ship with a crew."
+ "kunchenguid/firstmate": "Talk to one agent. Ship with a crew.",
+ "moh4696/open-3d-skills": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI.",
+ "lombiq/tailwind-agent-skills": "Agent-optimized Tailwind CSS v4 documentation skill with local snapshots and indexing.",
+ "tjboudreaux/cc-thinking-skills": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools",
+ "sentimony/skills": "",
+ "vinvcn/mattpocock-skills-zh-cn": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
+ "sentimony/cross-agent": "Experimental standalone cross-agent delegation plugin",
+ "lsegal/aviary": "Aviary is a full AI assistant platform. Connect your AI models to Slack, Signal, Discord, etc., have conversations, set up scheduled tasks, and let your agents work for you.",
+ "heygen-com/hyperframes-community-skills": "Community-maintained skills for specialized HyperFrames workflows."
 }

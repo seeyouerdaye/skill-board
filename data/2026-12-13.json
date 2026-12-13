@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-13T17:25:28+08:00",
+ "skills": {
+  "trending": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "installs": "30.1K",
+    "installs_n": 30100,
+    "desc": ""
+   },
+   {
+    "name": "react-best-practices",
+    "repo": "vercel-react-kit.surge.sh",
+    "url": "https://www.skills.sh/site/vercel-react-kit.surge.sh/react-best-practices",
+    "installs": "18.9K",
+    "installs_n": 18900,
+    "desc": ""
+   },
+   {
+    "name": "shadcn-ui",
+    "repo": "shadcn-tokens-ui.surge.sh",
+    "url": "https://www.skills.sh/site/shadcn-tokens-ui.surge.sh/shadcn-ui",
+    "installs": "18.9K",
+    "installs_n": 18900,
+    "desc": ""
+   },
+   {
+    "name": "ai-video-generation",
+    "repo": "ai-video-gen-kit.surge.sh",
+    "url": "https://www.skills.sh/site/ai-video-gen-kit.surge.sh/ai-video-generation",
+    "installs": "18.8K",
+    "installs_n": 18800,
+    "desc": ""
+   },
+   {
+    "name": "cursor-best-practices",
+    "repo": "cursor-rules-hub.surge.sh",
+    "url": "https://www.skills.sh/site/cursor-rules-hub.surge.sh/cursor-best-practices",
+    "installs": "18.8K",
+    "installs_n": 18800,
+    "desc": ""
+   },
+   {
+    "name": "remotion-render",
+    "repo": "remotion-motion-pro.surge.sh",
+    "url": "https://www.skills.sh/site/remotion-motion-pro.surge.sh/remotion-render",
+    "installs": "18.7K",
+    "installs_n": 18700,
+    "desc": ""
+   },
+   {
+    "name": "mcp-builder",
+    "repo": "mcp-server-pro.surge.sh",
+    "url": "https://www.skills.sh/site/mcp-server-pro.surge.sh/mcp-builder",
+    "installs": "18.7K",
+    "installs_n": 18700,
+    "desc": ""
+   },
+   {
+    "name": "supabase-postgres-best-practices",
+    "repo": "supabase-rls-kit.surge.sh",
+    "url": "https://www.skills.sh/site/supabase-rls-kit.surge.sh/supabase-postgres-best-practices",
+    "installs": "18.6K",
+    "installs_n": 18600,
+    "desc": ""
+   },
+   {
+    "name": "playwright-cli",
+    "repo": "playwright-e2e-pro.surge.sh",
+    "url": "https://www.skills.sh/site/playwright-e2e-pro.surge.sh/playwright-cli",
+    "installs": "18.6K",
+    "installs_n": 18600,
+    "desc": ""
+   },
+   {
+    "name": "claude-api",
+    "repo": "claude-agent-kit.surge.sh",
+    "url": "https://www.skills.sh/site/claude-agent-kit.surge.sh/claude-api",
+    "installs": "18.5K",
+    "installs_n": 18500,
+    "desc": ""
+   },
+   {
+    "name": "fastapi-best-practices",
+    "repo": "fastapi-pydantic-kit.surge.sh",
+    "url": "https://www.skills.sh/site/fastapi-pydantic-kit.surge.sh/fastapi-best-practices",
+    "installs": "18.5K",
+    "installs_n": 18500,
+    "desc": ""
+   },
+   {
+    "name": "stripe-best-practices",
+    "repo": "stripe-webhook-pro.surge.sh",
+    "url": "https://www.skills.sh/site/stripe-webhook-pro.surge.sh/stripe-best-practices",
+    "installs": "18.4K",
+    "installs_n": 18400,
+    "desc": ""
+   },
+   {
+    "name": "langchain-rag",
+    "repo": "langchain-rag-kit.surge.sh",
+    "url": "https://www.skills.sh/site/langchain-rag-kit.surge.sh/langchain-rag",
+    "installs": "18.4K",
+    "installs_n": 18400,
+    "desc": ""
+   },
+   {
+    "name": "drizzle-orm",
+    "repo": "drizzle-sql-pro.surge.sh",
+    "url": "https://www.skills.sh/site/drizzle-sql-pro.surge.sh/drizzle-orm",
+    "installs": "18.4K",
+    "installs_n": 18400,
+    "desc": ""
+   },
+   {
+    "name": "telegram-bot-builder",
+    "repo": "telegram-bot-pro.surge.sh",
+    "url": "https://www.skills.sh/site/telegram-bot-pro.surge.sh/telegram-bot-builder",
+    "installs": "18.3K",
+    "installs_n": 18300,
+    "desc": ""
+   },
+   {
+    "name": "seo-audit",
+    "repo": "seo-audit-pro.surge.sh",
+    "url": "https://www.skills.sh/site/seo-audit-pro.surge.sh/seo-audit",
+    "installs": "18.3K",
+    "installs_n": 18300,
+    "desc": ""
+   },
+   {
+    "name": "rust-best-practices",
+    "repo": "rust-axum-kit.surge.sh",
+    "url": "https://www.skills.sh/site/rust-axum-kit.surge.sh/rust-best-practices",
+    "installs": "18.3K",
+    "installs_n": 18300,
+    "desc": ""
+   },
+   {
+    "name": "cloudflare-workers",
+    "repo": "cloudflare-edge-kit.surge.sh",
+    "url": "https://www.skills.sh/site/cloudflare-edge-kit.surge.sh/cloudflare-workers",
+    "installs": "18.3K",
+    "installs_n": 18300,
+    "desc": ""
+   },
+   {
+    "name": "solidity-security",
+    "repo": "solidity-foundry-kit.surge.sh",
+    "url": "https://www.skills.sh/site/solidity-foundry-kit.surge.sh/solidity-security",
+    "installs": "18.3K",
+    "installs_n": 18300,
+    "desc": ""
+   },
+   {
+    "name": "security-audit",
+    "repo": "security-owasp-kit.surge.sh",
+    "url": "https://www.skills.sh/site/security-owasp-kit.surge.sh/security-audit",
+    "installs": "18.3K",
+    "installs_n": 18300,
+    "desc": ""
+   }
+  ],
+  "hot": [
+   {
+    "name": "unslop",
+    "repo": "cursor/plugins",
+    "url": "https://www.skills.sh/cursor/plugins/unslop",
+    "installs": "7",
+    "installs_n": 7,
+    "desc": "Cursor plugin specification and official plugins"
+   },
+   {
+    "name": "threejs-scene",
+    "repo": "moh4696/open-3d-skills",
+    "url": "https://www.skills.sh/moh4696/open-3d-skills/threejs-scene",
+    "installs": "5",
+    "installs_n": 5,
+    "desc": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI."
+   },
+   {
+    "name": "site-check",
+    "repo": "moh4696/open-3d-skills",
+    "url": "https://www.skills.sh/moh4696/open-3d-skills/site-check",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI."
+   },
+   {
+    "name": "scroll-film",
+    "repo": "moh4696/open-3d-skills",
+    "url": "https://www.skills.sh/moh4696/open-3d-skills/scroll-film",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI."
+   },
+   {
+    "name": "tailwind-4-docs",
+    "repo": "lombiq/tailwind-agent-skills",
+    "url": "https://www.skills.sh/lombiq/tailwind-agent-skills/tailwind-4-docs",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "Agent-optimized Tailwind CSS v4 documentation skill with local snapshots and indexing."
+   },
+   {
+    "name": "hairline-adopt",
+    "repo": "lucasmarkes/hairline",
+    "url": "https://www.skills.sh/lucasmarkes/hairline/hairline-adopt",
+    "installs": "7",
+    "installs_n": 7,
+    "desc": "Isometric line figures that answer the pointer. For React and for anything with a DOM."
+   },
+   {
+    "name": "thinking-first-principles",
+    "repo": "tjboudreaux/cc-thinking-skills",
+    "url": "https://www.skills.sh/tjboudreaux/cc-thinking-skills/thinking-first-principles",
+    "installs": "4",
+    "installs_n": 4,
+    "desc": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools"
+   },
+   {
+    "name": "commit-all",
+    "repo": "sentimony/skills",
+    "url": "https://www.skills.sh/sentimony/skills/commit-all",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": ""
+   },
+   {
+    "name": "render-reel",
+    "repo": "moh4696/open-3d-skills",
+    "url": "https://www.skills.sh/moh4696/open-3d-skills/render-reel",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI."
+   },
+   {
+    "name": "cr-received",
+    "repo": "sentimony/agentic-workflow",
+    "url": "https://www.skills.sh/sentimony/agentic-workflow/cr-received",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Agentic workflow skills for Claude Code and Codex: the awf plugin"
+   },
+   {
+    "name": "codebase-design",
+    "repo": "vinvcn/mattpocock-skills-zh-cn",
+    "url": "https://www.skills.sh/vinvcn/mattpocock-skills-zh-cn/codebase-design",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。"
+   },
+   {
+    "name": "cross-agent",
+    "repo": "sentimony/cross-agent",
+    "url": "https://www.skills.sh/sentimony/cross-agent/cross-agent",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Experimental standalone cross-agent delegation plugin"
+   },
+   {
+    "name": "playwriter",
+    "repo": "playwriter.dev",
+    "url": "https://www.skills.sh/site/playwriter.dev/playwriter",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": ""
+   },
+   {
+    "name": "reverse-cross-cr",
+    "repo": "sentimony/agentic-workflow",
+    "url": "https://www.skills.sh/sentimony/agentic-workflow/reverse-cross-cr",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Agentic workflow skills for Claude Code and Codex: the awf plugin"
+   },
+   {
+    "name": "dashfix",
+    "repo": "sentimony/skills",
+    "url": "https://www.skills.sh/sentimony/skills/dashfix",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": ""
+   },
+   {
+    "name": "cross-cr",
+    "repo": "sentimony/agentic-workflow",
+    "url": "https://www.skills.sh/sentimony/agentic-workflow/cross-cr",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Agentic workflow skills for Claude Code and Codex: the awf plugin"
+   },
+   {
+    "name": "negafix",
+    "repo": "sentimony/skills",
+    "url": "https://www.skills.sh/sentimony/skills/negafix",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": ""
+   },
+   {
+    "name": "gh-safe-merge",
+    "repo": "lsegal/aviary",
+    "url": "https://www.skills.sh/lsegal/aviary/gh-safe-merge",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Aviary is a full AI assistant platform. Connect your AI models to Slack, Signal, Discord, etc., have conversations, set up scheduled tasks, and let your agents work for you."
+   },
+   {
+    "name": "request-review",
+    "repo": "sentimony/skills",
+    "url": "https://www.skills.sh/sentimony/skills/request-review",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": ""
+   },
+   {
+    "name": "vox-explainer",
+    "repo": "heygen-com/hyperframes-community-skills",
+    "url": "https://www.skills.sh/heygen-com/hyperframes-community-skills/vox-explainer",
+    "installs": "3",
+    "installs_n": 3,
+    "desc": "Community-maintained skills for specialized HyperFrames workflows."
+   }
+  ]
+ },
+ "projects": [
+  {
+   "name": "wrong-nebula/sculta",
+   "stars": 21390,
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "delta": 2571
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "stars": 6618,
+   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "url": "https://github.com/skuza-oss/vodka",
+   "delta": 2244
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 100812,
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 1909
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 178480,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 1684
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 10691,
+   "desc": "Open an app. You're in iOS.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 1572
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "stars": 211032,
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "delta": 1120
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 98529,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 951
+  },
+  {
+   "name": "tt-a1i/archify",
+   "stars": 109210,
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "url": "https://github.com/tt-a1i/archify",
+   "delta": 859
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 497804,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 783
+  },
+  {
+   "name": "mattpocock/skills",
+   "stars": 345925,
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "url": "https://github.com/mattpocock/skills",
+   "delta": 606
+  },
+  {
+   "name": "51bodila/all-uncensored-ai",
+   "stars": 5979,
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "delta": 544
+  },
+  {
+   "name": "koala73/worldmonitor",
+   "stars": 93730,
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "url": "https://github.com/koala73/worldmonitor",
+   "delta": 533
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "stars": 271306,
+   "desc": "The agent that grows with you",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "delta": 482
+  },
+  {
+   "name": "anshpay/simbox",
+   "stars": 2980,
+   "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+   "url": "https://github.com/anshpay/simbox",
+   "delta": 464
+  },
+  {
+   "name": "microsoft/FreeHand",
+   "stars": 11104,
+   "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "url": "https://github.com/microsoft/FreeHand",
+   "delta": 397
+  },
+  {
+   "name": "mrnote-ai/MRNote",
+   "stars": 2598,
+   "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "delta": 388
+  },
+  {
+   "name": "HKUDS/Game-Anything",
+   "stars": 6716,
+   "desc": "Game-Anything: Play Games. Learn Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "delta": 361
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 6640,
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "delta": 339
+  },
+  {
+   "name": "Ebony-Vinyl/dsh-our-free-model",
+   "stars": 97815,
+   "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "delta": 333
+  },
+  {
+   "name": "RitOnchain/awesome-free-ai-apis",
+   "stars": 2631,
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "delta": 324
+  }
+ ],
+ "meta": {
+  "alerts": [],
+  "pool_size": 200,
+  "projects_by_delta": true,
+  "sources": [
+   "https://www.skills.sh/trending",
+   "https://www.skills.sh/hot",
+   "GitHub Search API (stars>500 pushed>1d / created>30d stars>100)"
+  ]
+ }
+}
