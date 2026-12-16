@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:54:26+08:00",
+ "generated_at": "2026-12-16T17:41:42+08:00",
  "skills": {
   "trending": [
    {
@@ -14,32 +14,32 @@
     "name": "agent-browser",
     "repo": "vercel-labs/agent-browser",
     "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
-    "installs": "25.2K",
-    "installs_n": 25200,
+    "installs": "25.0K",
+    "installs_n": 25000,
     "desc": "Browser automation CLI for AI agents"
    },
    {
     "name": "design-mobile-apps",
     "repo": "designed-by-ai/skills",
     "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
-    "installs": "22.6K",
-    "installs_n": 22600,
+    "installs": "20.2K",
+    "installs_n": 20200,
     "desc": "Agent skills"
    },
    {
     "name": "find-skills",
     "repo": "vercel-labs/skills",
     "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
-    "installs": "14.7K",
-    "installs_n": 14700,
+    "installs": "14.3K",
+    "installs_n": 14300,
     "desc": "The open agent skills tool - npx skills"
    },
    {
     "name": "hyperframes",
     "repo": "heygen-com/hyperframes",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
-    "installs": "12.7K",
-    "installs_n": 12700,
+    "installs": "11.8K",
+    "installs_n": 11800,
     "desc": "Write HTML. Render video. Built for agents."
    },
    {
@@ -54,56 +54,64 @@
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "6.5K",
-    "installs_n": 6500,
+    "installs": "8.6K",
+    "installs_n": 8600,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "cloud-sandbox",
     "repo": "whytryharder/superpowers",
     "url": "https://www.skills.sh/whytryharder/superpowers/cloud-sandbox",
-    "installs": "6.5K",
-    "installs_n": 6500,
+    "installs": "8.5K",
+    "installs_n": 8500,
     "desc": ""
+   },
+   {
+    "name": "remotion-captions",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-captions",
+    "installs": "8.1K",
+    "installs_n": 8100,
+    "desc": "Agent Skills"
    },
    {
     "name": "grilling",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/grilling",
-    "installs": "6.2K",
-    "installs_n": 6200,
+    "installs": "6.0K",
+    "installs_n": 6000,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "grill-me",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/grill-me",
-    "installs": "5.8K",
-    "installs_n": 5800,
+    "installs": "5.7K",
+    "installs_n": 5700,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "agent-browser",
     "repo": "beltsh/superpowers",
     "url": "https://www.skills.sh/beltsh/superpowers/agent-browser",
-    "installs": "5.0K",
-    "installs_n": 5000,
+    "installs": "5.1K",
+    "installs_n": 5100,
     "desc": ""
    },
    {
     "name": "frontend-design",
     "repo": "anthropics/skills",
     "url": "https://www.skills.sh/anthropics/skills/frontend-design",
-    "installs": "4.9K",
-    "installs_n": 4900,
+    "installs": "4.8K",
+    "installs_n": 4800,
     "desc": "Public repository for Agent Skills"
    },
    {
     "name": "domain-modeling",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
-    "installs": "4.7K",
-    "installs_n": 4700,
+    "installs": "4.6K",
+    "installs_n": 4600,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
@@ -115,52 +123,44 @@
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
+    "name": "tdd",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/tdd",
+    "installs": "4.3K",
+    "installs_n": 4300,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
     "name": "web-design-guidelines",
     "repo": "vercel-labs/agent-skills",
     "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
-    "installs": "4.5K",
-    "installs_n": 4500,
+    "installs": "4.2K",
+    "installs_n": 4200,
     "desc": "Vercel's official collection of agent skills"
+   },
+   {
+    "name": "thinkui",
+    "repo": "thinkui.xyz",
+    "url": "https://www.skills.sh/site/thinkui.xyz/thinkui",
+    "installs": "4.2K",
+    "installs_n": 4200,
+    "desc": ""
    },
    {
     "name": "remotion-to-hyperframes",
     "repo": "heygen-com/hyperframes",
     "url": "https://www.skills.sh/heygen-com/hyperframes/remotion-to-hyperframes",
-    "installs": "4.4K",
-    "installs_n": 4400,
-    "desc": "Write HTML. Render video. Built for agents."
-   },
-   {
-    "name": "tdd",
-    "repo": "mattpocock/skills",
-    "url": "https://www.skills.sh/mattpocock/skills/tdd",
-    "installs": "4.4K",
-    "installs_n": 4400,
-    "desc": "Skills for Real Engineers. Straight from my .agents directory."
-   },
-   {
-    "name": "slideshow",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/slideshow",
-    "installs": "4.3K",
-    "installs_n": 4300,
+    "installs": "4.2K",
+    "installs_n": 4200,
     "desc": "Write HTML. Render video. Built for agents."
    },
    {
     "name": "code-review",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/code-review",
-    "installs": "4.3K",
-    "installs_n": 4300,
+    "installs": "4.1K",
+    "installs_n": 4100,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
-   },
-   {
-    "name": "figma",
-    "repo": "heygen-com/hyperframes",
-    "url": "https://www.skills.sh/heygen-com/hyperframes/figma",
-    "installs": "4.2K",
-    "installs_n": 4200,
-    "desc": "Write HTML. Render video. Built for agents."
    }
   ],
   "hot": [
@@ -168,309 +168,309 @@
     "name": "ea",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ea",
-    "installs": "82",
-    "installs_n": 82,
+    "installs": "68",
+    "installs_n": 68,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
-    "name": "next-cache-components-adoption",
-    "repo": "vercel/next.js",
-    "url": "https://www.skills.sh/vercel/next.js/next-cache-components-adoption",
-    "installs": "59",
-    "installs_n": 59,
-    "desc": "The React Framework"
+    "name": "loremipsum",
+    "repo": "fbin2333/openclaw-skills-codex-optimized",
+    "url": "https://www.skills.sh/fbin2333/openclaw-skills-codex-optimized/loremipsum",
+    "installs": "42",
+    "installs_n": 42,
+    "desc": "OpenClaw-compatible optimized skill set (20 skills) with stricter execution and verification gates."
    },
    {
-    "name": "game-visuals",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-visuals",
-    "installs": "32",
-    "installs_n": 32,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
+    "name": "theme-factory",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/theme-factory",
+    "installs": "42",
+    "installs_n": 42,
+    "desc": "Public repository for Agent Skills"
    },
    {
-    "name": "web-game-playtest",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/web-game-playtest",
+    "name": "canvas-design",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/canvas-design",
+    "installs": "52",
+    "installs_n": 52,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "slack-gif-creator",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/slack-gif-creator",
+    "installs": "35",
+    "installs_n": 35,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "sharp-edges",
+    "repo": "trailofbits/skills",
+    "url": "https://www.skills.sh/trailofbits/skills/sharp-edges",
     "installs": "31",
     "installs_n": 31,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
+    "desc": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
    },
    {
-    "name": "game-loop",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-loop",
-    "installs": "31",
-    "installs_n": 31,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
-   },
-   {
-    "name": "gsap-utils",
-    "repo": "greensock/gsap-skills",
-    "url": "https://www.skills.sh/greensock/gsap-skills/gsap-utils",
-    "installs": "48",
-    "installs_n": 48,
-    "desc": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage."
-   },
-   {
-    "name": "pptx-nova",
-    "repo": "hustcer/pptx-nova",
-    "url": "https://www.skills.sh/hustcer/pptx-nova/pptx-nova",
-    "installs": "16",
-    "installs_n": 16,
-    "desc": "PowerPoint, rebuilt for agents. Not another slide generator. Create, edit, translate, and refurbish truly editable decks with DeckKit design systems, template-aware workflows, and visual QA. Powered by xdoc."
-   },
-   {
-    "name": "gsap-core",
-    "repo": "greensock/gsap-skills",
-    "url": "https://www.skills.sh/greensock/gsap-skills/gsap-core",
-    "installs": "56",
-    "installs_n": 56,
-    "desc": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage."
-   },
-   {
-    "name": "vega-multi-tv-migration",
-    "repo": "amazonappdev/devices-agent-skills",
-    "url": "https://www.skills.sh/amazonappdev/devices-agent-skills/vega-multi-tv-migration",
-    "installs": "11",
-    "installs_n": 11,
-    "desc": "Collection of Amazon Devices Community Agent Skills"
-   },
-   {
-    "name": "lark-whiteboard",
-    "repo": "larksuite/cli",
-    "url": "https://www.skills.sh/larksuite/cli/lark-whiteboard",
+    "name": "gws-slides",
+    "repo": "googleworkspace/cli",
+    "url": "https://www.skills.sh/googleworkspace/cli/gws-slides",
     "installs": "30",
     "installs_n": 30,
-    "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
+    "desc": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills."
    },
    {
-    "name": "cloud-sandbox",
-    "repo": "whytryharder/superpowers",
-    "url": "https://www.skills.sh/whytryharder/superpowers/cloud-sandbox",
-    "installs": "229",
-    "installs_n": 229,
-    "desc": ""
+    "name": "algorithmic-art",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/algorithmic-art",
+    "installs": "36",
+    "installs_n": 36,
+    "desc": "Public repository for Agent Skills"
    },
    {
-    "name": "unreal-niagara",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/unreal-niagara",
+    "name": "variant-analysis",
+    "repo": "trailofbits/skills",
+    "url": "https://www.skills.sh/trailofbits/skills/variant-analysis",
     "installs": "30",
     "installs_n": 30,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
+    "desc": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
    },
    {
-    "name": "unreal-enhanced-input",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/unreal-enhanced-input",
+    "name": "semgrep",
+    "repo": "trailofbits/skills",
+    "url": "https://www.skills.sh/trailofbits/skills/semgrep",
     "installs": "30",
     "installs_n": 30,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
+    "desc": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
    },
    {
-    "name": "unreal-packaging",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/unreal-packaging",
-    "installs": "30",
-    "installs_n": 30,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
-   },
-   {
-    "name": "lark-attendance",
-    "repo": "larksuite/cli",
-    "url": "https://www.skills.sh/larksuite/cli/lark-attendance",
+    "name": "recipe-create-gmail-filter",
+    "repo": "googleworkspace/cli",
+    "url": "https://www.skills.sh/googleworkspace/cli/recipe-create-gmail-filter",
     "installs": "29",
     "installs_n": 29,
-    "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
+    "desc": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills."
    },
    {
-    "name": "fix-errors",
-    "repo": "warpdotdev/common-skills",
-    "url": "https://www.skills.sh/warpdotdev/common-skills/fix-errors",
-    "installs": "9",
-    "installs_n": 9,
-    "desc": ""
+    "name": "vulnerability-triage-brocards",
+    "repo": "trailofbits/skills",
+    "url": "https://www.skills.sh/trailofbits/skills/vulnerability-triage-brocards",
+    "installs": "28",
+    "installs_n": 28,
+    "desc": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
    },
    {
-    "name": "performance-optimization",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/performance-optimization",
+    "name": "excalidraw-diagram",
+    "repo": "coleam00/excalidraw-diagram-skill",
+    "url": "https://www.skills.sh/coleam00/excalidraw-diagram-skill/excalidraw-diagram",
+    "installs": "28",
+    "installs_n": 28,
+    "desc": "Skill to give Claude Code (and any coding agent) the ability to generate beautiful and practical Excalidraw diagrams."
+   },
+   {
+    "name": "sarif-parsing",
+    "repo": "trailofbits/skills",
+    "url": "https://www.skills.sh/trailofbits/skills/sarif-parsing",
+    "installs": "28",
+    "installs_n": 28,
+    "desc": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
+   },
+   {
+    "name": "brand-guidelines",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/brand-guidelines",
     "installs": "34",
     "installs_n": 34,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
+    "desc": "Public repository for Agent Skills"
    },
    {
-    "name": "lark-wiki",
-    "repo": "larksuite/cli",
-    "url": "https://www.skills.sh/larksuite/cli/lark-wiki",
-    "installs": "29",
-    "installs_n": 29,
-    "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
+    "name": "academy-guide",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/academy-guide",
+    "installs": "32",
+    "installs_n": 32,
+    "desc": "Public repository for Agent Skills"
    },
    {
-    "name": "lark-doc",
-    "repo": "larksuite/cli",
-    "url": "https://www.skills.sh/larksuite/cli/lark-doc",
-    "installs": "29",
-    "installs_n": 29,
-    "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills."
+    "name": "internal-comms",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/internal-comms",
+    "installs": "32",
+    "installs_n": 32,
+    "desc": "Public repository for Agent Skills"
    },
    {
-    "name": "unreal-behavior-trees",
-    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-    "url": "https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/unreal-behavior-trees",
-    "installs": "29",
-    "installs_n": 29,
-    "desc": "74 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
+    "name": "supply-chain-risk-auditor",
+    "repo": "trailofbits/skills",
+    "url": "https://www.skills.sh/trailofbits/skills/supply-chain-risk-auditor",
+    "installs": "31",
+    "installs_n": 31,
+    "desc": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
+   },
+   {
+    "name": "gws-sheets",
+    "repo": "googleworkspace/cli",
+    "url": "https://www.skills.sh/googleworkspace/cli/gws-sheets",
+    "installs": "31",
+    "installs_n": 31,
+    "desc": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills."
+   },
+   {
+    "name": "gws-gmail-read",
+    "repo": "googleworkspace/cli",
+    "url": "https://www.skills.sh/googleworkspace/cli/gws-gmail-read",
+    "installs": "31",
+    "installs_n": 31,
+    "desc": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills."
    }
   ]
  },
  "projects": [
   {
-   "name": "rokartur/rscode",
-   "stars": 10374,
-   "desc": "Visual Studio Code, rebuilt in Rust",
-   "url": "https://github.com/rokartur/rscode",
-   "delta": 4264
+   "name": "walidboulanouar/freefall",
+   "stars": 11939,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "delta": 8384
   },
   {
    "name": "stablyai/orca",
-   "stars": 185303,
+   "stars": 187501,
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "url": "https://github.com/stablyai/orca",
-   "delta": 3867
-  },
-  {
-   "name": "heygen-com/hyperframes",
-   "stars": 106126,
-   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "delta": 3701
+   "delta": 2198
   },
   {
    "name": "LewisOrton/tailremote",
-   "stars": 6539,
+   "stars": 8117,
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "url": "https://github.com/LewisOrton/tailremote",
-   "delta": 3419
+   "delta": 1578
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 107626,
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 1500
   },
   {
    "name": "wrong-nebula/sculta",
-   "stars": 27757,
+   "stars": 29098,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "url": "https://github.com/wrong-nebula/sculta",
-   "delta": 2908
-  },
-  {
-   "name": "skuza-oss/vodka",
-   "stars": 10964,
-   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "url": "https://github.com/skuza-oss/vodka",
-   "delta": 2090
+   "delta": 1341
   },
   {
    "name": "gary23w/f-ck_data_brokers",
-   "stars": 8678,
+   "stars": 9694,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "delta": 2067
-  },
-  {
-   "name": "pingdotgg/t3code",
-   "stars": 101477,
-   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "url": "https://github.com/pingdotgg/t3code",
-   "delta": 1621
-  },
-  {
-   "name": "tiann/iDroid",
-   "stars": 13743,
-   "desc": "Open an app. You're in iOS.",
-   "url": "https://github.com/tiann/iDroid",
-   "delta": 1534
-  },
-  {
-   "name": "morluto/rea",
-   "stars": 500238,
-   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "url": "https://github.com/morluto/rea",
-   "delta": 1354
+   "delta": 1016
   },
   {
    "name": "mattpocock/skills",
-   "stars": 347927,
+   "stars": 348848,
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/mattpocock/skills",
-   "delta": 1215
+   "delta": 921
+  },
+  {
+   "name": "rokartur/rscode",
+   "stars": 11244,
+   "desc": "Visual Studio Code, rebuilt in Rust",
+   "url": "https://github.com/rokartur/rscode",
+   "delta": 870
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 501096,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 858
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "stars": 11810,
+   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "url": "https://github.com/skuza-oss/vodka",
+   "delta": 846
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 102308,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 831
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 14327,
+   "desc": "Open an app. You're in iOS.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 584
   },
   {
    "name": "NousResearch/hermes-agent",
-   "stars": 272762,
+   "stars": 273298,
    "desc": "The agent that grows with you",
    "url": "https://github.com/NousResearch/hermes-agent",
-   "delta": 823
+   "delta": 536
   },
   {
    "name": "tt-a1i/archify",
-   "stars": 110750,
+   "stars": 111205,
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "url": "https://github.com/tt-a1i/archify",
-   "delta": 817
-  },
-  {
-   "name": "clipy-recorder/clipy",
-   "stars": 3946,
-   "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-   "url": "https://github.com/clipy-recorder/clipy",
-   "delta": 693
-  },
-  {
-   "name": "alesha-pro/llm.asm",
-   "stars": 8465,
-   "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "delta": 676
+   "delta": 455
   },
   {
    "name": "affaan-m/ECC",
-   "stars": 323264,
+   "stars": 323689,
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "url": "https://github.com/affaan-m/ECC",
-   "delta": 644
+   "delta": 425
   },
   {
-   "name": "microsoft/FreeHand",
-   "stars": 12148,
-   "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-   "url": "https://github.com/microsoft/FreeHand",
-   "delta": 582
-  },
-  {
-   "name": "Ebony-Vinyl/dsh-our-free-model",
-   "stars": 98650,
-   "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "delta": 514
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 164313,
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "delta": 281
   },
   {
    "name": "pbakaus/impeccable",
-   "stars": 126817,
+   "stars": 127098,
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "url": "https://github.com/pbakaus/impeccable",
-   "delta": 512
+   "delta": 281
   },
   {
-   "name": "51bodila/all-uncensored-ai",
-   "stars": 6921,
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "delta": 471
+   "name": "microsoft/FreeHand",
+   "stars": 12427,
+   "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "url": "https://github.com/microsoft/FreeHand",
+   "delta": 279
+  },
+  {
+   "name": "HKUDS/Game-Anything",
+   "stars": 7937,
+   "desc": "Game-Anything: Play Games. Learn Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "delta": 268
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "stars": 220893,
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "delta": 254
   }
  ],
  "meta": {
   "alerts": [],
-  "pool_size": 199,
+  "pool_size": 200,
   "projects_by_delta": true,
   "sources": [
    "https://www.skills.sh/trending",

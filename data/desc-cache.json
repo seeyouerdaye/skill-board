@@ -331,5 +331,7 @@
  "vinvcn/mattpocock-skills-zh-cn": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
  "sentimony/cross-agent": "Experimental standalone cross-agent delegation plugin",
  "lsegal/aviary": "Aviary is a full AI assistant platform. Connect your AI models to Slack, Signal, Discord, etc., have conversations, set up scheduled tasks, and let your agents work for you.",
- "heygen-com/hyperframes-community-skills": "Community-maintained skills for specialized HyperFrames workflows."
+ "heygen-com/hyperframes-community-skills": "Community-maintained skills for specialized HyperFrames workflows.",
+ "fbin2333/openclaw-skills-codex-optimized": "OpenClaw-compatible optimized skill set (20 skills) with stricter execution and verification gates.",
+ "coleam00/excalidraw-diagram-skill": "Skill to give Claude Code (and any coding agent) the ability to generate beautiful and practical Excalidraw diagrams."
 }
