@@ -334,5 +334,8 @@
  "heygen-com/hyperframes-community-skills": "Community-maintained skills for specialized HyperFrames workflows.",
  "fbin2333/openclaw-skills-codex-optimized": "OpenClaw-compatible optimized skill set (20 skills) with stricter execution and verification gates.",
  "coleam00/excalidraw-diagram-skill": "Skill to give Claude Code (and any coding agent) the ability to generate beautiful and practical Excalidraw diagrams.",
- "leonxlnx/cinetic": "Cinematic launch films and motion design from code, directed by your coding agent."
+ "leonxlnx/cinetic": "Cinematic launch films and motion design from code, directed by your coding agent.",
+ "2dmurali/review-loop-skill": "",
+ "pbakaus/impeccable": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+ "giuseppe-trisciuoglio/developer-kit": "Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI."
 }

@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-18T09:11:26+08:00",
+ "skills": {
+  "trending": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "installs": "26.5K",
+    "installs_n": 26500,
+    "desc": ""
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "23.5K",
+    "installs_n": 23500,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "designed-by-ai/skills",
+    "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "installs": "20.5K",
+    "installs_n": 20500,
+    "desc": "Agent skills"
+   },
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "installs": "13.5K",
+    "installs_n": 13500,
+    "desc": "The open agent skills tool - npx skills"
+   },
+   {
+    "name": "ui-taste",
+    "repo": "uizze.sh",
+    "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+    "installs": "12.8K",
+    "installs_n": 12800,
+    "desc": ""
+   },
+   {
+    "name": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+    "installs": "10.9K",
+    "installs_n": 10900,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "cloud-sandbox",
+    "repo": "whytryharder/superpowers",
+    "url": "https://www.skills.sh/whytryharder/superpowers/cloud-sandbox",
+    "installs": "8.4K",
+    "installs_n": 8400,
+    "desc": ""
+   },
+   {
+    "name": "remotion-best-practices",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+    "installs": "8.3K",
+    "installs_n": 8300,
+    "desc": "Agent Skills"
+   },
+   {
+    "name": "uizze-ui",
+    "repo": "uizze/uizze",
+    "url": "https://www.skills.sh/uizze/uizze/uizze-ui",
+    "installs": "7.6K",
+    "installs_n": 7600,
+    "desc": "Build better UI with coding agents. Free design skills, a PR finish gate, and MCP references from 800,000+ web and iOS screens."
+   },
+   {
+    "name": "remotion-markup",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-markup",
+    "installs": "7.5K",
+    "installs_n": 7500,
+    "desc": "Agent Skills"
+   },
+   {
+    "name": "microsoft-foundry",
+    "repo": "microsoft/azure-skills",
+    "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+    "installs": "6.4K",
+    "installs_n": 6400,
+    "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
+   },
+   {
+    "name": "grilling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grilling",
+    "installs": "5.8K",
+    "installs_n": 5800,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "grill-me",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+    "installs": "5.4K",
+    "installs_n": 5400,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "agent-browser",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/agent-browser",
+    "installs": "5.0K",
+    "installs_n": 5000,
+    "desc": ""
+   },
+   {
+    "name": "frontend-design",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+    "installs": "4.9K",
+    "installs_n": 4900,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "domain-modeling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "installs": "4.5K",
+    "installs_n": 4500,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "grill-with-docs",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+    "installs": "4.4K",
+    "installs_n": 4400,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "thinkui",
+    "repo": "thinkui.xyz",
+    "url": "https://www.skills.sh/site/thinkui.xyz/thinkui",
+    "installs": "4.2K",
+    "installs_n": 4200,
+    "desc": ""
+   },
+   {
+    "name": "web-design-guidelines",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+    "installs": "4.2K",
+    "installs_n": 4200,
+    "desc": "Vercel's official collection of agent skills"
+   },
+   {
+    "name": "tdd",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/tdd",
+    "installs": "4.2K",
+    "installs_n": 4200,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   }
+  ],
+  "hot": [
+   {
+    "name": "ui-taste",
+    "repo": "uizze.sh",
+    "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+    "installs": "495",
+    "installs_n": 495,
+    "desc": ""
+   },
+   {
+    "name": "uizze-ui",
+    "repo": "uizze/uizze",
+    "url": "https://www.skills.sh/uizze/uizze/uizze-ui",
+    "installs": "312",
+    "installs_n": 312,
+    "desc": "Build better UI with coding agents. Free design skills, a PR finish gate, and MCP references from 800,000+ web and iOS screens."
+   },
+   {
+    "name": "review-loop",
+    "repo": "2dmurali/review-loop-skill",
+    "url": "https://www.skills.sh/2dmurali/review-loop-skill/review-loop",
+    "installs": "270",
+    "installs_n": 270,
+    "desc": ""
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "931",
+    "installs_n": 931,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "design-taste-frontend",
+    "repo": "leonxlnx/taste-skill",
+    "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend",
+    "installs": "196",
+    "installs_n": 196,
+    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+   },
+   {
+    "name": "image-to-ui",
+    "repo": "uizze/uizze",
+    "url": "https://www.skills.sh/uizze/uizze/image-to-ui",
+    "installs": "101",
+    "installs_n": 101,
+    "desc": "Build better UI with coding agents. Free design skills, a PR finish gate, and MCP references from 800,000+ web and iOS screens."
+   },
+   {
+    "name": "skill-creator",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/skill-creator",
+    "installs": "120",
+    "installs_n": 120,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "diagram-design",
+    "repo": "cathrynlavery/diagram-design",
+    "url": "https://www.skills.sh/cathrynlavery/diagram-design/diagram-design",
+    "installs": "97",
+    "installs_n": 97,
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+   },
+   {
+    "name": "shadcn",
+    "repo": "shadcn-ui/ui",
+    "url": "https://www.skills.sh/shadcn-ui/ui/shadcn",
+    "installs": "130",
+    "installs_n": 130,
+    "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own."
+   },
+   {
+    "name": "impeccable",
+    "repo": "pbakaus/impeccable",
+    "url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
+    "installs": "140",
+    "installs_n": 140,
+    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+   },
+   {
+    "name": "next-cache-components-optimizer",
+    "repo": "vercel/next.js",
+    "url": "https://www.skills.sh/vercel/next.js/next-cache-components-optimizer",
+    "installs": "75",
+    "installs_n": 75,
+    "desc": "The React Framework"
+   },
+   {
+    "name": "emil-design-eng",
+    "repo": "emilkowalski/skills",
+    "url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+    "installs": "151",
+    "installs_n": 151,
+    "desc": "Skills for Designers and Engineers."
+   },
+   {
+    "name": "ui-ux-pro-max",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+    "installs": "131",
+    "installs_n": 131,
+    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+   },
+   {
+    "name": "ui-research",
+    "repo": "emilkowalski/skills",
+    "url": "https://www.skills.sh/emilkowalski/skills/ui-research",
+    "installs": "63",
+    "installs_n": 63,
+    "desc": "Skills for Designers and Engineers."
+   },
+   {
+    "name": "typescript-advanced-types",
+    "repo": "wshobson/agents",
+    "url": "https://www.skills.sh/wshobson/agents/typescript-advanced-types",
+    "installs": "65",
+    "installs_n": 65,
+    "desc": "Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi"
+   },
+   {
+    "name": "tailwind-css-patterns",
+    "repo": "giuseppe-trisciuoglio/developer-kit",
+    "url": "https://www.skills.sh/giuseppe-trisciuoglio/developer-kit/tailwind-css-patterns",
+    "installs": "62",
+    "installs_n": 62,
+    "desc": "Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI."
+   },
+   {
+    "name": "react-hook-form",
+    "repo": "pproenca/dot-skills",
+    "url": "https://www.skills.sh/pproenca/dot-skills/react-hook-form",
+    "installs": "62",
+    "installs_n": 62,
+    "desc": "A collection of AI agent skills following the Agent Skills open format"
+   },
+   {
+    "name": "zod",
+    "repo": "pproenca/dot-skills",
+    "url": "https://www.skills.sh/pproenca/dot-skills/zod",
+    "installs": "62",
+    "installs_n": 62,
+    "desc": "A collection of AI agent skills following the Agent Skills open format"
+   },
+   {
+    "name": "frontend-design",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+    "installs": "207",
+    "installs_n": 207,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "supabase",
+    "repo": "supabase/agent-skills",
+    "url": "https://www.skills.sh/supabase/agent-skills/supabase",
+    "installs": "81",
+    "installs_n": 81,
+    "desc": "Agent Skills to help developers using AI agents with Supabase"
+   }
+  ]
+ },
+ "projects": [
+  {
+   "name": "walidboulanouar/freefall",
+   "stars": 25973,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "delta": 7074
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 191927,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 2846
+  },
+  {
+   "name": "saadkamal/opensky",
+   "stars": 4830,
+   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "url": "https://github.com/saadkamal/opensky",
+   "delta": 1807
+  },
+  {
+   "name": "wrong-nebula/sculta",
+   "stars": 31309,
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "delta": 1286
+  },
+  {
+   "name": "LewisOrton/tailremote",
+   "stars": 10142,
+   "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "delta": 1116
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 502938,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 1083
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 104002,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 994
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 109638,
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 981
+  },
+  {
+   "name": "PopostAI/popost",
+   "stars": 3692,
+   "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+   "url": "https://github.com/PopostAI/popost",
+   "delta": 899
+  },
+  {
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "stars": 3834,
+   "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "delta": 880
+  },
+  {
+   "name": "rokartur/rscode",
+   "stars": 12716,
+   "desc": "Visual Studio Code, rebuilt in Rust",
+   "url": "https://github.com/rokartur/rscode",
+   "delta": 841
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "stars": 13312,
+   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "url": "https://github.com/skuza-oss/vodka",
+   "delta": 821
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 15525,
+   "desc": "Open an app. You're in iOS.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 739
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "stars": 3198,
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "delta": 474
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": 127781,
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "url": "https://github.com/pbakaus/impeccable",
+   "delta": 408
+  },
+  {
+   "name": "tt-a1i/archify",
+   "stars": 111875,
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "url": "https://github.com/tt-a1i/archify",
+   "delta": 379
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "stars": 273945,
+   "desc": "The agent that grows with you",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "delta": 378
+  },
+  {
+   "name": "future-agi/omega",
+   "stars": 1837,
+   "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "url": "https://github.com/future-agi/omega",
+   "delta": 363
+  },
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "stars": 10488,
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "delta": 331
+  },
+  {
+   "name": "anomalyco/opencode",
+   "stars": 233917,
+   "desc": "The open source coding agent.",
+   "url": "https://github.com/anomalyco/opencode",
+   "delta": 324
+  }
+ ],
+ "meta": {
+  "alerts": [],
+  "pool_size": 200,
+  "projects_by_delta": true,
+  "sources": [
+   "https://www.skills.sh/trending",
+   "https://www.skills.sh/hot",
+   "GitHub Search API (stars>500 pushed>1d / created>30d stars>100)"
+  ]
+ }
+}
