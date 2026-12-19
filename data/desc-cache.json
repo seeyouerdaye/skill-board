@@ -337,5 +337,10 @@
  "leonxlnx/cinetic": "Cinematic launch films and motion design from code, directed by your coding agent.",
  "2dmurali/review-loop-skill": "",
  "pbakaus/impeccable": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
- "giuseppe-trisciuoglio/developer-kit": "Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI."
+ "giuseppe-trisciuoglio/developer-kit": "Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.",
+ "lusor-ai/lusor": "Turn mobile apps into agent-ready data. Scrape, crawl and interact with mobile app data on iOS and Android devices.",
+ "lusor-ai/plugins": "Lusor plugins for AI agents: Cursor, Factory Droid, Grok Build, Hermes Agent, Perplexity",
+ "resend/resend-skills": "Agent Skills for working with Resend to send and receive emails.",
+ "bytebase/dbhub": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse.",
+ "addyosmani/web-quality-skills": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
 }
