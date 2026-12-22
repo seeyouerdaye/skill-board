@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-22T10:59:40+08:00",
+ "skills": {
+  "trending": [
+   {
+    "name": "ai-video-generation",
+    "repo": "beltsh/superpowers",
+    "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+    "installs": "25.9K",
+    "installs_n": 25900,
+    "desc": ""
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "23.5K",
+    "installs_n": 23500,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "design-mobile-apps",
+    "repo": "quicktodesign/skills",
+    "url": "https://www.skills.sh/quicktodesign/skills/design-mobile-apps",
+    "installs": "21.4K",
+    "installs_n": 21400,
+    "desc": "Agent skills"
+   },
+   {
+    "name": "ui-taste",
+    "repo": "uizze.sh",
+    "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+    "installs": "19.6K",
+    "installs_n": 19600,
+    "desc": ""
+   },
+   {
+    "name": "uizze-ui",
+    "repo": "uizze/uizze",
+    "url": "https://www.skills.sh/uizze/uizze/uizze-ui",
+    "installs": "11.5K",
+    "installs_n": 11500,
+    "desc": "Build better UI with coding agents. Free design skills, a PR finish gate, and MCP references from 800,000+ web and iOS screens."
+   },
+   {
+    "name": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+    "installs": "10.4K",
+    "installs_n": 10400,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "hyperframes-cli",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+    "installs": "10.4K",
+    "installs_n": 10400,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "flask",
+    "repo": "fluentbitswagger724/python-fastapi-kit",
+    "url": "https://www.skills.sh/fluentbitswagger724/python-fastapi-kit/flask",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "telegram",
+    "repo": "tmux833/stripe-webhooks-kit",
+    "url": "https://www.skills.sh/tmux833/stripe-webhooks-kit/telegram",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "media-use",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "storybook",
+    "repo": "openidumber/tailwind-shadcn-kit",
+    "url": "https://www.skills.sh/openidumber/tailwind-shadcn-kit/storybook",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "tauri",
+    "repo": "trailansible/rust-golang-kit",
+    "url": "https://www.skills.sh/trailansible/rust-golang-kit/tauri",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "web3",
+    "repo": "vendoredverdigris/solidity-foundry-kit",
+    "url": "https://www.skills.sh/vendoredverdigris/solidity-foundry-kit/web3",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "solidity",
+    "repo": "vendoredverdigris/solidity-foundry-kit",
+    "url": "https://www.skills.sh/vendoredverdigris/solidity-foundry-kit/solidity",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "docker-compose",
+    "repo": "ncerny611/docker-kubernetes-kit",
+    "url": "https://www.skills.sh/ncerny611/docker-kubernetes-kit/docker-compose",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "embeddings",
+    "repo": "henryk149/langchain-ai-sdk-kit",
+    "url": "https://www.skills.sh/henryk149/langchain-ai-sdk-kit/embeddings",
+    "installs": "10.3K",
+    "installs_n": 10300,
+    "desc": ""
+   },
+   {
+    "name": "telegram-bot-architecture",
+    "repo": "quail8286/postgres-rls-kit",
+    "url": "https://www.skills.sh/quail8286/postgres-rls-kit/telegram-bot-architecture",
+    "installs": "10.2K",
+    "installs_n": 10200,
+    "desc": ""
+   },
+   {
+    "name": "tts",
+    "repo": "cemm6342/trpc-graphql-kit",
+    "url": "https://www.skills.sh/cemm6342/trpc-graphql-kit/tts",
+    "installs": "10.2K",
+    "installs_n": 10200,
+    "desc": ""
+   },
+   {
+    "name": "remotion-video",
+    "repo": "cemm6342/trpc-graphql-kit",
+    "url": "https://www.skills.sh/cemm6342/trpc-graphql-kit/remotion-video",
+    "installs": "10.2K",
+    "installs_n": 10200,
+    "desc": ""
+   },
+   {
+    "name": "fastify",
+    "repo": "osprey-valley/typescript-nodejs-kit",
+    "url": "https://www.skills.sh/osprey-valley/typescript-nodejs-kit/fastify",
+    "installs": "10.1K",
+    "installs_n": 10100,
+    "desc": ""
+   }
+  ],
+  "hot": [
+   {
+    "name": "telegram-bot-security-audit",
+    "repo": "frederick659/code-review-debugging-kit",
+    "url": "https://www.skills.sh/frederick659/code-review-debugging-kit/telegram-bot-security-audit",
+    "installs": "751",
+    "installs_n": 751,
+    "desc": ""
+   },
+   {
+    "name": "telegram-bot-api-design",
+    "repo": "artifactprairie/r3f-drei-kit",
+    "url": "https://www.skills.sh/artifactprairie/r3f-drei-kit/telegram-bot-api-design",
+    "installs": "751",
+    "installs_n": 751,
+    "desc": ""
+   },
+   {
+    "name": "faceless-video-automation",
+    "repo": "betty4631/ai-agents-mcp-kit",
+    "url": "https://www.skills.sh/betty4631/ai-agents-mcp-kit/faceless-video-automation",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": "Production Agent Skills for Claude Code, Cursor, Codex, Windsurf, MCP Servers, LangChain RAG, Solidity Foundry, Remotion Video, and Document Automation."
+   },
+   {
+    "name": "cloudflare-jwt-verify-edge",
+    "repo": "kubernetes75/windsurf-cascade-kit",
+    "url": "https://www.skills.sh/kubernetes75/windsurf-cascade-kit/cloudflare-jwt-verify-edge",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": ""
+   },
+   {
+    "name": "ai-music-suno-prompts",
+    "repo": "betty4631/ai-agents-mcp-kit",
+    "url": "https://www.skills.sh/betty4631/ai-agents-mcp-kit/ai-music-suno-prompts",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": "Production Agent Skills for Claude Code, Cursor, Codex, Windsurf, MCP Servers, LangChain RAG, Solidity Foundry, Remotion Video, and Document Automation."
+   },
+   {
+    "name": "ai-shorts-pipeline",
+    "repo": "betty4631/ai-agents-mcp-kit",
+    "url": "https://www.skills.sh/betty4631/ai-agents-mcp-kit/ai-shorts-pipeline",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": "Production Agent Skills for Claude Code, Cursor, Codex, Windsurf, MCP Servers, LangChain RAG, Solidity Foundry, Remotion Video, and Document Automation."
+   },
+   {
+    "name": "cloudflare-puppeteer-edge",
+    "repo": "marianakowalczyk/cloudflare-puppeteer-edge-cloudflare-cache-api-kit",
+    "url": "https://www.skills.sh/marianakowalczyk/cloudflare-puppeteer-edge-cloudflare-cache-api-kit/cloudflare-puppeteer-edge",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": ""
+   },
+   {
+    "name": "batch-video-rendering",
+    "repo": "betty4631/ai-agents-mcp-kit",
+    "url": "https://www.skills.sh/betty4631/ai-agents-mcp-kit/batch-video-rendering",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": "Production Agent Skills for Claude Code, Cursor, Codex, Windsurf, MCP Servers, LangChain RAG, Solidity Foundry, Remotion Video, and Document Automation."
+   },
+   {
+    "name": "storybook",
+    "repo": "openidumber/tailwind-shadcn-kit",
+    "url": "https://www.skills.sh/openidumber/tailwind-shadcn-kit/storybook",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": ""
+   },
+   {
+    "name": "video-scene-detection",
+    "repo": "betty4631/ai-agents-mcp-kit",
+    "url": "https://www.skills.sh/betty4631/ai-agents-mcp-kit/video-scene-detection",
+    "installs": "750",
+    "installs_n": 750,
+    "desc": "Production Agent Skills for Claude Code, Cursor, Codex, Windsurf, MCP Servers, LangChain RAG, Solidity Foundry, Remotion Video, and Document Automation."
+   },
+   {
+    "name": "dart",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/dart",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   },
+   {
+    "name": "postgres-pgvector-similarity",
+    "repo": "scottytakahashi42/remix-react-router-kit",
+    "url": "https://www.skills.sh/scottytakahashi42/remix-react-router-kit/postgres-pgvector-similarity",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": ""
+   },
+   {
+    "name": "mobile",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/mobile",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   },
+   {
+    "name": "css",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/css",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   },
+   {
+    "name": "react-native",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/react-native",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   },
+   {
+    "name": "telegram-bot-performance",
+    "repo": "leonbhat/slack-telegram-bots-kit",
+    "url": "https://www.skills.sh/leonbhat/slack-telegram-bots-kit/telegram-bot-performance",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": ""
+   },
+   {
+    "name": "ios",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/ios",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   },
+   {
+    "name": "figma",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/figma",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   },
+   {
+    "name": "express-api",
+    "repo": "hypervisor42/owasp-security-audit-kit",
+    "url": "https://www.skills.sh/hypervisor42/owasp-security-audit-kit/express-api",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": ""
+   },
+   {
+    "name": "html",
+    "repo": "qusaqehiv50/agent-skills-kit",
+    "url": "https://www.skills.sh/qusaqehiv50/agent-skills-kit/html",
+    "installs": "749",
+    "installs_n": 749,
+    "desc": "Production Agent Skills Kit for Claude Code, Cursor, Codex, and Windsurf (React, Next.js, TypeScript, Python, FastAPI, Rust, Docker, Supabase, MCP)."
+   }
+  ]
+ },
+ "projects": [
+  {
+   "name": "the-shop/mitnc",
+   "stars": 19853,
+   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "url": "https://github.com/the-shop/mitnc",
+   "delta": 7501
+  },
+  {
+   "name": "anthropics/rattle",
+   "stars": 29937,
+   "desc": "",
+   "url": "https://github.com/anthropics/rattle",
+   "delta": 4180
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 202472,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 3574
+  },
+  {
+   "name": "walidboulanouar/freefall",
+   "stars": 38712,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "delta": 2563
+  },
+  {
+   "name": "jonathanmuller/NoModem",
+   "stars": 9665,
+   "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "delta": 2035
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "stars": 17328,
+   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "url": "https://github.com/skuza-oss/vodka",
+   "delta": 1244
+  },
+  {
+   "name": "wrong-nebula/sculta",
+   "stars": 35341,
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "delta": 1242
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 506906,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 1239
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 107851,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 1185
+  },
+  {
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "stars": 7262,
+   "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "delta": 956
+  },
+  {
+   "name": "stencil-hq/tern",
+   "stars": 2577,
+   "desc": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+   "url": "https://github.com/stencil-hq/tern",
+   "delta": 936
+  },
+  {
+   "name": "azakhary/humanoit",
+   "stars": 6299,
+   "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "url": "https://github.com/azakhary/humanoit",
+   "delta": 871
+  },
+  {
+   "name": "ruvnet/RuView",
+   "stars": 108707,
+   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "url": "https://github.com/ruvnet/RuView",
+   "delta": 829
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "stars": 5101,
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "delta": 682
+  },
+  {
+   "name": "LewisOrton/tailremote",
+   "stars": 13031,
+   "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "delta": 661
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 18324,
+   "desc": "Open an app. You're in iOS.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 641
+  },
+  {
+   "name": "clipy-recorder/clipy",
+   "stars": 4952,
+   "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "delta": 591
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 111617,
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 569
+  },
+  {
+   "name": "shengshu-ai/Vidu-S3",
+   "stars": 2395,
+   "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "delta": 507
+  },
+  {
+   "name": "saadkamal/opensky",
+   "stars": 7103,
+   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "url": "https://github.com/saadkamal/opensky",
+   "delta": 497
+  }
+ ],
+ "meta": {
+  "alerts": [],
+  "pool_size": 200,
+  "projects_by_delta": true,
+  "sources": [
+   "https://www.skills.sh/trending",
+   "https://www.skills.sh/hot",
+   "GitHub Search API (stars>500 pushed>1d / created>30d stars>100)"
+  ]
+ }
+}
