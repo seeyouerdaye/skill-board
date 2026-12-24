@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:56:24+08:00",
+ "generated_at": "2026-12-24T10:11:46+08:00",
  "skills": {
   "trending": [
    {
@@ -86,8 +86,8 @@
     "name": "remotion-best-practices",
     "repo": "remotion-dev/skills",
     "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
-    "installs": "1.1M",
-    "installs_n": 1100000,
+    "installs": "1.2M",
+    "installs_n": 1200000,
     "desc": "Agent Skills"
    },
    {
@@ -126,40 +126,40 @@
     "name": "implement",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/implement",
-    "installs": "999.6K",
-    "installs_n": 999600,
+    "installs": "1.0M",
+    "installs_n": 1000000,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "ask-matt",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
-    "installs": "971.7K",
-    "installs_n": 971700,
+    "installs": "974.2K",
+    "installs_n": 974200,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "to-spec",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-spec",
-    "installs": "950.2K",
-    "installs_n": 950200,
+    "installs": "953.2K",
+    "installs_n": 953200,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "949.2K",
-    "installs_n": 949200,
+    "installs": "951.8K",
+    "installs_n": 951800,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "to-tickets",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
-    "installs": "944.1K",
-    "installs_n": 944100,
+    "installs": "947.1K",
+    "installs_n": 947100,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ],
@@ -248,8 +248,8 @@
     "name": "remotion-best-practices",
     "repo": "remotion-dev/skills",
     "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
-    "installs": "1.1M",
-    "installs_n": 1100000,
+    "installs": "1.2M",
+    "installs_n": 1200000,
     "desc": "Agent Skills"
    },
    {
@@ -288,184 +288,184 @@
     "name": "implement",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/implement",
-    "installs": "999.6K",
-    "installs_n": 999600,
+    "installs": "1.0M",
+    "installs_n": 1000000,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "ask-matt",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
-    "installs": "971.7K",
-    "installs_n": 971700,
+    "installs": "974.2K",
+    "installs_n": 974200,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "to-spec",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-spec",
-    "installs": "950.2K",
-    "installs_n": 950200,
+    "installs": "953.2K",
+    "installs_n": 953200,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "949.2K",
-    "installs_n": 949200,
+    "installs": "951.8K",
+    "installs_n": 951800,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "to-tickets",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
-    "installs": "944.1K",
-    "installs_n": 944100,
+    "installs": "947.1K",
+    "installs_n": 947100,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ]
  },
  "projects": [
   {
-   "name": "stablyai/orca",
-   "stars": 205094,
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "url": "https://github.com/stablyai/orca",
-   "delta": 2622
-  },
-  {
-   "name": "the-shop/mitnc",
-   "stars": 22090,
-   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "url": "https://github.com/the-shop/mitnc",
-   "delta": 2237
-  },
-  {
-   "name": "anthropics/rattle",
-   "stars": 31562,
-   "desc": "",
-   "url": "https://github.com/anthropics/rattle",
-   "delta": 1625
-  },
-  {
-   "name": "walidboulanouar/freefall",
-   "stars": 40272,
-   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "delta": 1560
-  },
-  {
    "name": "anomalyco/blood",
-   "stars": 4055,
+   "stars": 7539,
    "desc": "A stupidly fast language for building anything.",
    "url": "https://github.com/anomalyco/blood",
-   "delta": 1259
+   "delta": 3484
   },
   {
-   "name": "morluto/rea",
-   "stars": 507940,
-   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "url": "https://github.com/morluto/rea",
-   "delta": 1034
-  },
-  {
-   "name": "pingdotgg/t3code",
-   "stars": 108880,
-   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "url": "https://github.com/pingdotgg/t3code",
-   "delta": 1029
-  },
-  {
-   "name": "ruvnet/RuView",
-   "stars": 109731,
-   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-   "url": "https://github.com/ruvnet/RuView",
-   "delta": 1024
-  },
-  {
-   "name": "jonathanmuller/NoModem",
-   "stars": 10615,
-   "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "delta": 950
-  },
-  {
-   "name": "debpalash/VoiceStudio",
-   "stars": 134202,
-   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "url": "https://github.com/debpalash/VoiceStudio",
-   "delta": 902
-  },
-  {
-   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 167397,
-   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "delta": 885
-  },
-  {
-   "name": "wrong-nebula/sculta",
-   "stars": 36148,
-   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "delta": 807
-  },
-  {
-   "name": "tiann/iDroid",
-   "stars": 19017,
-   "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-   "url": "https://github.com/tiann/iDroid",
-   "delta": 693
-  },
-  {
-   "name": "heygen-com/hyperframes",
-   "stars": 112229,
-   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "delta": 612
-  },
-  {
-   "name": "azakhary/humanoit",
-   "stars": 6838,
-   "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "url": "https://github.com/azakhary/humanoit",
-   "delta": 539
+   "name": "stablyai/orca",
+   "stars": 208034,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 2940
   },
   {
    "name": "LewisOrton/tailremote",
-   "stars": 13568,
+   "stars": 15231,
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "url": "https://github.com/LewisOrton/tailremote",
-   "delta": 537
+   "delta": 1663
   },
   {
-   "name": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 7789,
-   "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "delta": 527
+   "name": "walidboulanouar/freefall",
+   "stars": 41710,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "delta": 1438
   },
   {
-   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "stars": 3315,
-   "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "delta": 516
+   "name": "the-shop/mitnc",
+   "stars": 23517,
+   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "url": "https://github.com/the-shop/mitnc",
+   "delta": 1427
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 508995,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 1055
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 109935,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 1055
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 19937,
+   "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 920
+  },
+  {
+   "name": "21ar/open-ui",
+   "stars": 3657,
+   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "url": "https://github.com/21ar/open-ui",
+   "delta": 915
+  },
+  {
+   "name": "anthropics/rattle",
+   "stars": 32452,
+   "desc": "",
+   "url": "https://github.com/anthropics/rattle",
+   "delta": 890
   },
   {
    "name": "sai2fast/zword",
-   "stars": 5347,
+   "stars": 6138,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "url": "https://github.com/sai2fast/zword",
-   "delta": 493
+   "delta": 791
   },
   {
-   "name": "lymvista/DeskDive",
-   "stars": 5487,
-   "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "url": "https://github.com/lymvista/DeskDive",
-   "delta": 476
+   "name": "cloudspannerecosystem/spannercg",
+   "stars": 3221,
+   "desc": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+   "url": "https://github.com/cloudspannerecosystem/spannercg",
+   "delta": 789
+  },
+  {
+   "name": "wrong-nebula/sculta",
+   "stars": 36902,
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "delta": 754
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 112926,
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 697
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "stars": 134752,
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "delta": 550
+  },
+  {
+   "name": "rokartur/rscode",
+   "stars": 15476,
+   "desc": "Visual Studio Code, rebuilt in Rust",
+   "url": "https://github.com/rokartur/rscode",
+   "delta": 488
+  },
+  {
+   "name": "Leonxlnx/taste-skill",
+   "stars": 132939,
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "delta": 459
+  },
+  {
+   "name": "Bndrwe/bob",
+   "stars": 3522,
+   "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+   "url": "https://github.com/Bndrwe/bob",
+   "delta": 455
+  },
+  {
+   "name": "codeWithNitish01/OpenUltron",
+   "stars": 3553,
+   "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+   "url": "https://github.com/codeWithNitish01/OpenUltron",
+   "delta": 433
+  },
+  {
+   "name": "jonathanmuller/NoModem",
+   "stars": 11047,
+   "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "delta": 432
   }
  ],
  "meta": {
