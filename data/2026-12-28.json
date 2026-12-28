@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-28T09:55:45+08:00",
+ "skills": {
+  "trending": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "installs": "4.9M",
+    "installs_n": 4900000,
+    "desc": "The open agent skills tool - npx skills"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "2.3M",
+    "installs_n": 2300000,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "hyperframes-cli",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+    "installs": "2.1M",
+    "installs_n": 2100000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+    "installs": "2.0M",
+    "installs_n": 2000000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "media-use",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+    "installs": "1.9M",
+    "installs_n": 1900000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "grill-me",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+    "installs": "1.8M",
+    "installs_n": 1800000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "hyperframes-registry",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
+    "installs": "1.8M",
+    "installs_n": 1800000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "grill-with-docs",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+    "installs": "1.5M",
+    "installs_n": 1500000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "frontend-design",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+    "installs": "1.3M",
+    "installs_n": 1300000,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "setup-matt-pocock-skills",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+    "installs": "1.3M",
+    "installs_n": 1300000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "remotion-best-practices",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+    "installs": "1.2M",
+    "installs_n": 1200000,
+    "desc": "Agent Skills"
+   },
+   {
+    "name": "domain-modeling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "installs": "1.2M",
+    "installs_n": 1200000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "web-design-guidelines",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Vercel's official collection of agent skills"
+   },
+   {
+    "name": "vercel-react-best-practices",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Vercel's official collection of agent skills"
+   },
+   {
+    "name": "hyperframes-animation",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "implement",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/implement",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "ask-matt",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
+    "installs": "981.3K",
+    "installs_n": 981300,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "to-spec",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/to-spec",
+    "installs": "961.8K",
+    "installs_n": 961800,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "microsoft-foundry",
+    "repo": "microsoft/azure-skills",
+    "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+    "installs": "955.8K",
+    "installs_n": 955800,
+    "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
+   },
+   {
+    "name": "to-tickets",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
+    "installs": "955.5K",
+    "installs_n": 955500,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   }
+  ],
+  "hot": [
+   {
+    "name": "find-skills",
+    "repo": "vercel-labs/skills",
+    "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+    "installs": "4.9M",
+    "installs_n": 4900000,
+    "desc": "The open agent skills tool - npx skills"
+   },
+   {
+    "name": "agent-browser",
+    "repo": "vercel-labs/agent-browser",
+    "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+    "installs": "2.3M",
+    "installs_n": 2300000,
+    "desc": "Browser automation CLI for AI agents"
+   },
+   {
+    "name": "hyperframes-cli",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+    "installs": "2.1M",
+    "installs_n": 2100000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+    "installs": "2.0M",
+    "installs_n": 2000000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "media-use",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+    "installs": "1.9M",
+    "installs_n": 1900000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "grill-me",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+    "installs": "1.8M",
+    "installs_n": 1800000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "hyperframes-registry",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
+    "installs": "1.8M",
+    "installs_n": 1800000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "grill-with-docs",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+    "installs": "1.5M",
+    "installs_n": 1500000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "frontend-design",
+    "repo": "anthropics/skills",
+    "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+    "installs": "1.3M",
+    "installs_n": 1300000,
+    "desc": "Public repository for Agent Skills"
+   },
+   {
+    "name": "setup-matt-pocock-skills",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+    "installs": "1.3M",
+    "installs_n": 1300000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "remotion-best-practices",
+    "repo": "remotion-dev/skills",
+    "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+    "installs": "1.2M",
+    "installs_n": 1200000,
+    "desc": "Agent Skills"
+   },
+   {
+    "name": "domain-modeling",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "installs": "1.2M",
+    "installs_n": 1200000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "web-design-guidelines",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Vercel's official collection of agent skills"
+   },
+   {
+    "name": "vercel-react-best-practices",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Vercel's official collection of agent skills"
+   },
+   {
+    "name": "hyperframes-animation",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Write HTML. Render video. Built for agents."
+   },
+   {
+    "name": "implement",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/implement",
+    "installs": "1.0M",
+    "installs_n": 1000000,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "ask-matt",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
+    "installs": "981.3K",
+    "installs_n": 981300,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "to-spec",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/to-spec",
+    "installs": "961.8K",
+    "installs_n": 961800,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   },
+   {
+    "name": "microsoft-foundry",
+    "repo": "microsoft/azure-skills",
+    "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+    "installs": "955.8K",
+    "installs_n": 955800,
+    "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
+   },
+   {
+    "name": "to-tickets",
+    "repo": "mattpocock/skills",
+    "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
+    "installs": "955.5K",
+    "installs_n": 955500,
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   }
+  ]
+ },
+ "projects": [
+  {
+   "name": "anomalyco/blood",
+   "stars": 16606,
+   "desc": "A stupidly fast language for building anything.",
+   "url": "https://github.com/anomalyco/blood",
+   "delta": 2829
+  },
+  {
+   "name": "fursonek/smooth",
+   "stars": 8858,
+   "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "url": "https://github.com/fursonek/smooth",
+   "delta": 2562
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 217315,
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "delta": 2038
+  },
+  {
+   "name": "anomalyco/bloodshot",
+   "stars": 4649,
+   "desc": "A code-first film studio written in Blood",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "delta": 1679
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "stars": 55128,
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "delta": 1230
+  },
+  {
+   "name": "context-dot-dev/blood-browser",
+   "stars": 3337,
+   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "delta": 1224
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 512773,
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "url": "https://github.com/morluto/rea",
+   "delta": 1015
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 114362,
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "delta": 1007
+  },
+  {
+   "name": "LewisOrton/tailremote",
+   "stars": 18567,
+   "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "delta": 995
+  },
+  {
+   "name": "opendatalab/MinerU",
+   "stars": 87257,
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "url": "https://github.com/opendatalab/MinerU",
+   "delta": 917
+  },
+  {
+   "name": "walidboulanouar/freefall",
+   "stars": 45459,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "delta": 892
+  },
+  {
+   "name": "wrong-nebula/sculta",
+   "stars": 40449,
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "delta": 886
+  },
+  {
+   "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "stars": 2986,
+   "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+   "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "delta": 884
+  },
+  {
+   "name": "yetone/alma",
+   "stars": 6974,
+   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "url": "https://github.com/yetone/alma",
+   "delta": 822
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 115054,
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 607
+  },
+  {
+   "name": "codeWithNitish01/OpenUltron",
+   "stars": 5480,
+   "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+   "url": "https://github.com/codeWithNitish01/OpenUltron",
+   "delta": 591
+  },
+  {
+   "name": "21ar/open-ui",
+   "stars": 5501,
+   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "url": "https://github.com/21ar/open-ui",
+   "delta": 513
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 22103,
+   "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 505
+  },
+  {
+   "name": "future-agi/omega",
+   "stars": 6778,
+   "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "url": "https://github.com/future-agi/omega",
+   "delta": 489
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "stars": 136585,
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "delta": 488
+  }
+ ],
+ "meta": {
+  "alerts": [],
+  "pool_size": 200,
+  "projects_by_delta": true,
+  "sources": [
+   "https://www.skills.sh/trending",
+   "https://www.skills.sh/hot",
+   "GitHub Search API (stars>500 pushed>1d / created>30d stars>100)"
+  ]
+ }
+}
