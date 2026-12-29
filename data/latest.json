@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:55:45+08:00",
+ "generated_at": "2026-12-29T12:07:02+08:00",
  "skills": {
   "trending": [
    {
@@ -30,8 +30,8 @@
     "name": "hyperframes",
     "repo": "heygen-com/hyperframes",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
-    "installs": "2.0M",
-    "installs_n": 2000000,
+    "installs": "2.1M",
+    "installs_n": 2100000,
     "desc": "Write HTML. Render video. Built for agents."
    },
    {
@@ -134,32 +134,32 @@
     "name": "ask-matt",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
-    "installs": "981.3K",
-    "installs_n": 981300,
+    "installs": "983.7K",
+    "installs_n": 983700,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "to-spec",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-spec",
-    "installs": "961.8K",
-    "installs_n": 961800,
+    "installs": "964.6K",
+    "installs_n": 964600,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "955.8K",
-    "installs_n": 955800,
+    "installs": "959.1K",
+    "installs_n": 959100,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "to-tickets",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
-    "installs": "955.5K",
-    "installs_n": 955500,
+    "installs": "958.2K",
+    "installs_n": 958200,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ],
@@ -192,8 +192,8 @@
     "name": "hyperframes",
     "repo": "heygen-com/hyperframes",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
-    "installs": "2.0M",
-    "installs_n": 2000000,
+    "installs": "2.1M",
+    "installs_n": 2100000,
     "desc": "Write HTML. Render video. Built for agents."
    },
    {
@@ -296,32 +296,32 @@
     "name": "ask-matt",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
-    "installs": "981.3K",
-    "installs_n": 981300,
+    "installs": "983.7K",
+    "installs_n": 983700,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "to-spec",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-spec",
-    "installs": "961.8K",
-    "installs_n": 961800,
+    "installs": "964.6K",
+    "installs_n": 964600,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "955.8K",
-    "installs_n": 955800,
+    "installs": "959.1K",
+    "installs_n": 959100,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "to-tickets",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
-    "installs": "955.5K",
-    "installs_n": 955500,
+    "installs": "958.2K",
+    "installs_n": 958200,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ]
@@ -329,143 +329,143 @@
  "projects": [
   {
    "name": "anomalyco/blood",
-   "stars": 16606,
+   "stars": 20422,
    "desc": "A stupidly fast language for building anything.",
    "url": "https://github.com/anomalyco/blood",
-   "delta": 2829
-  },
-  {
-   "name": "fursonek/smooth",
-   "stars": 8858,
-   "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "url": "https://github.com/fursonek/smooth",
-   "delta": 2562
+   "delta": 3816
   },
   {
    "name": "stablyai/orca",
-   "stars": 217315,
+   "stars": 220658,
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "url": "https://github.com/stablyai/orca",
-   "delta": 2038
+   "delta": 3343
   },
   {
-   "name": "anomalyco/bloodshot",
-   "stars": 4649,
-   "desc": "A code-first film studio written in Blood",
-   "url": "https://github.com/anomalyco/bloodshot",
-   "delta": 1679
-  },
-  {
-   "name": "BaaRai/ARTEX",
-   "stars": 55128,
-   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "delta": 1230
-  },
-  {
-   "name": "context-dot-dev/blood-browser",
-   "stars": 3337,
-   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "url": "https://github.com/context-dot-dev/blood-browser",
-   "delta": 1224
+   "name": "fursonek/smooth",
+   "stars": 10875,
+   "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "url": "https://github.com/fursonek/smooth",
+   "delta": 2017
   },
   {
    "name": "morluto/rea",
-   "stars": 512773,
+   "stars": 514317,
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
    "url": "https://github.com/morluto/rea",
-   "delta": 1015
+   "delta": 1544
   },
   {
    "name": "pingdotgg/t3code",
-   "stars": 114362,
+   "stars": 115782,
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
    "url": "https://github.com/pingdotgg/t3code",
-   "delta": 1007
+   "delta": 1420
   },
   {
-   "name": "LewisOrton/tailremote",
-   "stars": 18567,
-   "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "url": "https://github.com/LewisOrton/tailremote",
-   "delta": 995
+   "name": "anomalyco/bloodshot",
+   "stars": 6060,
+   "desc": "A code-first film studio written in Blood",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "delta": 1411
   },
   {
    "name": "opendatalab/MinerU",
-   "stars": 87257,
+   "stars": 88503,
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "url": "https://github.com/opendatalab/MinerU",
-   "delta": 917
+   "delta": 1246
+  },
+  {
+   "name": "context-dot-dev/blood-browser",
+   "stars": 4360,
+   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "delta": 1023
+  },
+  {
+   "name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "stars": 3367,
+   "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+   "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "delta": 985
+  },
+  {
+   "name": "LewisOrton/tailremote",
+   "stars": 19532,
+   "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "delta": 965
+  },
+  {
+   "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "stars": 3324,
+   "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+   "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "delta": 959
   },
   {
    "name": "walidboulanouar/freefall",
-   "stars": 45459,
+   "stars": 46402,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "delta": 892
+   "delta": 943
   },
   {
    "name": "wrong-nebula/sculta",
-   "stars": 40449,
+   "stars": 41323,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "url": "https://github.com/wrong-nebula/sculta",
-   "delta": 886
-  },
-  {
-   "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-   "stars": 2986,
-   "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-   "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-   "delta": 884
+   "delta": 874
   },
   {
    "name": "yetone/alma",
-   "stars": 6974,
+   "stars": 7771,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "url": "https://github.com/yetone/alma",
-   "delta": 822
+   "delta": 797
   },
   {
    "name": "heygen-com/hyperframes",
-   "stars": 115054,
+   "stars": 115770,
    "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
    "url": "https://github.com/heygen-com/hyperframes",
-   "delta": 607
-  },
-  {
-   "name": "codeWithNitish01/OpenUltron",
-   "stars": 5480,
-   "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-   "url": "https://github.com/codeWithNitish01/OpenUltron",
-   "delta": 591
-  },
-  {
-   "name": "21ar/open-ui",
-   "stars": 5501,
-   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-   "url": "https://github.com/21ar/open-ui",
-   "delta": 513
-  },
-  {
-   "name": "tiann/iDroid",
-   "stars": 22103,
-   "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-   "url": "https://github.com/tiann/iDroid",
-   "delta": 505
-  },
-  {
-   "name": "future-agi/omega",
-   "stars": 6778,
-   "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "url": "https://github.com/future-agi/omega",
-   "delta": 489
+   "delta": 716
   },
   {
    "name": "debpalash/VoiceStudio",
-   "stars": 136585,
+   "stars": 137295,
    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
    "url": "https://github.com/debpalash/VoiceStudio",
-   "delta": 488
+   "delta": 710
+  },
+  {
+   "name": "tiann/iDroid",
+   "stars": 22783,
+   "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "url": "https://github.com/tiann/iDroid",
+   "delta": 680
+  },
+  {
+   "name": "21ar/open-ui",
+   "stars": 6128,
+   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "url": "https://github.com/21ar/open-ui",
+   "delta": 627
+  },
+  {
+   "name": "51bodila/all-uncensored-ai",
+   "stars": 9434,
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "delta": 552
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": 132285,
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "url": "https://github.com/pbakaus/impeccable",
+   "delta": 543
   }
  ],
  "meta": {
