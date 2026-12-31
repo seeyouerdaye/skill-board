@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T10:23:20+08:00",
+ "generated_at": "2026-12-31T10:06:52+08:00",
  "skills": {
   "trending": [
    {
     "name": "find-skills",
     "repo": "vercel-labs/skills",
     "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
-    "installs": "4.9M",
-    "installs_n": 4900000,
+    "installs": "5.0M",
+    "installs_n": 5000000,
     "desc": "The open agent skills tool - npx skills"
    },
    {
@@ -134,32 +134,32 @@
     "name": "ask-matt",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
-    "installs": "985.9K",
-    "installs_n": 985900,
+    "installs": "988.4K",
+    "installs_n": 988400,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "to-spec",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-spec",
-    "installs": "967.2K",
-    "installs_n": 967200,
+    "installs": "970.1K",
+    "installs_n": 970100,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "965.3K",
-    "installs_n": 965300,
+    "installs": "969.5K",
+    "installs_n": 969500,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "to-tickets",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
-    "installs": "960.8K",
-    "installs_n": 960800,
+    "installs": "963.6K",
+    "installs_n": 963600,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ],
@@ -168,8 +168,8 @@
     "name": "find-skills",
     "repo": "vercel-labs/skills",
     "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
-    "installs": "4.9M",
-    "installs_n": 4900000,
+    "installs": "5.0M",
+    "installs_n": 5000000,
     "desc": "The open agent skills tool - npx skills"
    },
    {
@@ -296,32 +296,32 @@
     "name": "ask-matt",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
-    "installs": "985.9K",
-    "installs_n": 985900,
+    "installs": "988.4K",
+    "installs_n": 988400,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "to-spec",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-spec",
-    "installs": "967.2K",
-    "installs_n": 967200,
+    "installs": "970.1K",
+    "installs_n": 970100,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    },
    {
     "name": "microsoft-foundry",
     "repo": "microsoft/azure-skills",
     "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
-    "installs": "965.3K",
-    "installs_n": 965300,
+    "installs": "969.5K",
+    "installs_n": 969500,
     "desc": "Official agent plugin providing skills and MCP server configurations for Azure scenarios."
    },
    {
     "name": "to-tickets",
     "repo": "mattpocock/skills",
     "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
-    "installs": "960.8K",
-    "installs_n": 960800,
+    "installs": "963.6K",
+    "installs_n": 963600,
     "desc": "Skills for Real Engineers. Straight from my .agents directory."
    }
   ]
@@ -329,143 +329,143 @@
  "projects": [
   {
    "name": "anomalyco/blood",
-   "stars": 23685,
+   "stars": 29086,
    "desc": "A stupidly fast language for building anything.",
    "url": "https://github.com/anomalyco/blood",
-   "delta": 3263
+   "delta": 5401
   },
   {
    "name": "stablyai/orca",
-   "stars": 223289,
+   "stars": 226141,
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "url": "https://github.com/stablyai/orca",
-   "delta": 2631
+   "delta": 2852
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "stars": 59872,
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "delta": 1517
+  },
+  {
+   "name": "zhinea/tinydroid",
+   "stars": 3714,
+   "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "url": "https://github.com/zhinea/tinydroid",
+   "delta": 1327
   },
   {
    "name": "pingdotgg/t3code",
-   "stars": 117232,
+   "stars": 118527,
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
    "url": "https://github.com/pingdotgg/t3code",
-   "delta": 1450
-  },
-  {
-   "name": "morluto/rea",
-   "stars": 515756,
-   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "url": "https://github.com/morluto/rea",
-   "delta": 1439
+   "delta": 1295
   },
   {
    "name": "fursonek/smooth",
-   "stars": 12116,
+   "stars": 13272,
    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "url": "https://github.com/fursonek/smooth",
-   "delta": 1241
+   "delta": 1156
+  },
+  {
+   "name": "Taichu-AI/ZDTaichu5.1-4B",
+   "stars": 3333,
+   "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "delta": 960
+  },
+  {
+   "name": "everettjf/PocketNT",
+   "stars": 3405,
+   "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+   "url": "https://github.com/everettjf/PocketNT",
+   "delta": 926
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "stars": 226458,
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "delta": 902
   },
   {
    "name": "anomalyco/bloodshot",
-   "stars": 6916,
+   "stars": 7774,
    "desc": "A code-first film studio written in Blood",
    "url": "https://github.com/anomalyco/bloodshot",
-   "delta": 856
-  },
-  {
-   "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-   "stars": 4022,
-   "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-   "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-   "delta": 698
-  },
-  {
-   "name": "walidboulanouar/freefall",
-   "stars": 47079,
-   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "delta": 677
+   "delta": 858
   },
   {
    "name": "tiann/iDroid",
-   "stars": 23424,
+   "stars": 24187,
    "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "url": "https://github.com/tiann/iDroid",
-   "delta": 641
-  },
-  {
-   "name": "heygen-com/hyperframes",
-   "stars": 116408,
-   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "delta": 638
-  },
-  {
-   "name": "context-dot-dev/blood-browser",
-   "stars": 4987,
-   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "url": "https://github.com/context-dot-dev/blood-browser",
-   "delta": 627
-  },
-  {
-   "name": "wrong-nebula/sculta",
-   "stars": 41945,
-   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "delta": 622
+   "delta": 763
   },
   {
    "name": "opendatalab/MinerU",
-   "stars": 89075,
+   "stars": 89799,
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "url": "https://github.com/opendatalab/MinerU",
-   "delta": 572
+   "delta": 724
+  },
+  {
+   "name": "walidboulanouar/freefall",
+   "stars": 47793,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "delta": 714
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 117096,
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "delta": 688
   },
   {
    "name": "NousResearch/hermes-agent",
-   "stars": 277569,
+   "stars": 278253,
    "desc": "The agent that grows with you",
    "url": "https://github.com/NousResearch/hermes-agent",
-   "delta": 544
+   "delta": 684
   },
   {
-   "name": "debpalash/VoiceStudio",
-   "stars": 137839,
-   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "url": "https://github.com/debpalash/VoiceStudio",
-   "delta": 544
+   "name": "wrong-nebula/sculta",
+   "stars": 42568,
+   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "delta": 623
   },
   {
-   "name": "LiteLoaderCC/LiteloaderCC",
-   "stars": 3134,
-   "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-   "delta": 538
-  },
-  {
-   "name": "future-agi/omega",
-   "stars": 7783,
-   "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "url": "https://github.com/future-agi/omega",
-   "delta": 497
+   "name": "context-dot-dev/blood-browser",
+   "stars": 5550,
+   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "delta": 563
   },
   {
    "name": "LewisOrton/tailremote",
-   "stars": 20022,
+   "stars": 20544,
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "url": "https://github.com/LewisOrton/tailremote",
-   "delta": 490
+   "delta": 522
   },
   {
-   "name": "Rover1218/PixelPerch",
-   "stars": 2929,
-   "desc": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-   "url": "https://github.com/Rover1218/PixelPerch",
-   "delta": 423
+   "name": "recompdev/tequila",
+   "stars": 2807,
+   "desc": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+   "url": "https://github.com/recompdev/tequila",
+   "delta": 494
   },
   {
-   "name": "infiniflow/ragflow",
-   "stars": 96723,
-   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-   "url": "https://github.com/infiniflow/ragflow",
-   "delta": 421
+   "name": "paperclipai/paperclip",
+   "stars": 125737,
+   "desc": "The open-source app everyone uses to manage agents at work",
+   "url": "https://github.com/paperclipai/paperclip",
+   "delta": 418
   }
  ],
  "meta": {
